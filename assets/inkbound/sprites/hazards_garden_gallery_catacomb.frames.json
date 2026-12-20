@@ -1,0 +1,649 @@
+{
+  "image": "assets/inkbound/sprites/hazards_garden_gallery_catacomb.webp",
+  "grid": {
+    "cols": 4,
+    "rows": 4,
+    "frameWidth": 288,
+    "frameHeight": 288
+  },
+  "frames": [
+    {
+      "name": "tungau_kosong_1",
+      "source": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 39,
+        "y": 116,
+        "w": 210,
+        "h": 153
+      },
+      "anchor": {
+        "x": 144,
+        "y": 268
+      }
+    },
+    {
+      "name": "tungau_kosong_2",
+      "source": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 325,
+        "y": 104,
+        "w": 213,
+        "h": 165
+      },
+      "anchor": {
+        "x": 432,
+        "y": 268
+      }
+    },
+    {
+      "name": "tungau_kosong_3",
+      "source": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 617,
+        "y": 106,
+        "w": 205,
+        "h": 163
+      },
+      "anchor": {
+        "x": 720,
+        "y": 268
+      }
+    },
+    {
+      "name": "tungau_kosong_4",
+      "source": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 908,
+        "y": 103,
+        "w": 199,
+        "h": 166
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 268
+      }
+    },
+    {
+      "name": "patung_penjaga_1",
+      "source": {
+        "x": 0,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 69,
+        "y": 313,
+        "w": 149,
+        "h": 244
+      },
+      "anchor": {
+        "x": 144,
+        "y": 556
+      }
+    },
+    {
+      "name": "patung_penjaga_2",
+      "source": {
+        "x": 288,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 348,
+        "y": 310,
+        "w": 168,
+        "h": 247
+      },
+      "anchor": {
+        "x": 432,
+        "y": 556
+      }
+    },
+    {
+      "name": "patung_penjaga_3",
+      "source": {
+        "x": 576,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 639,
+        "y": 313,
+        "w": 162,
+        "h": 244
+      },
+      "anchor": {
+        "x": 720,
+        "y": 556
+      }
+    },
+    {
+      "name": "patung_penjaga_4",
+      "source": {
+        "x": 864,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 915,
+        "y": 305,
+        "w": 186,
+        "h": 252
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 556
+      }
+    },
+    {
+      "name": "angin_kering_1",
+      "source": {
+        "x": 0,
+        "y": 576,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 67,
+        "y": 751,
+        "w": 154,
+        "h": 94
+      },
+      "anchor": {
+        "x": 144,
+        "y": 844
+      }
+    },
+    {
+      "name": "angin_kering_2",
+      "source": {
+        "x": 288,
+        "y": 576,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 336,
+        "y": 698,
+        "w": 192,
+        "h": 147
+      },
+      "anchor": {
+        "x": 432,
+        "y": 844
+      }
+    },
+    {
+      "name": "angin_kering_3",
+      "source": {
+        "x": 576,
+        "y": 576,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 621,
+        "y": 667,
+        "w": 197,
+        "h": 178
+      },
+      "anchor": {
+        "x": 720,
+        "y": 844
+      }
+    },
+    {
+      "name": "angin_kering_4",
+      "source": {
+        "x": 864,
+        "y": 576,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 901,
+        "y": 654,
+        "w": 214,
+        "h": 191
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 844
+      }
+    },
+    {
+      "name": "ngengat_lilin_1",
+      "source": {
+        "x": 0,
+        "y": 864,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 48,
+        "y": 945,
+        "w": 192,
+        "h": 188
+      },
+      "anchor": {
+        "x": 144,
+        "y": 1132
+      }
+    },
+    {
+      "name": "ngengat_lilin_2",
+      "source": {
+        "x": 288,
+        "y": 864,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 311,
+        "y": 985,
+        "w": 241,
+        "h": 148
+      },
+      "anchor": {
+        "x": 432,
+        "y": 1132
+      }
+    },
+    {
+      "name": "ngengat_lilin_3",
+      "source": {
+        "x": 576,
+        "y": 864,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 606,
+        "y": 944,
+        "w": 228,
+        "h": 189
+      },
+      "anchor": {
+        "x": 720,
+        "y": 1132
+      }
+    },
+    {
+      "name": "ngengat_lilin_4",
+      "source": {
+        "x": 864,
+        "y": 864,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 898,
+        "y": 946,
+        "w": 219,
+        "h": 187
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 1132
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "tungau_kosong",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "tungau_kosong_1",
+          "source": {
+            "x": 0,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 39,
+            "y": 116,
+            "w": 210,
+            "h": 153
+          },
+          "anchor": {
+            "x": 144,
+            "y": 268
+          }
+        },
+        {
+          "name": "tungau_kosong_2",
+          "source": {
+            "x": 288,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 325,
+            "y": 104,
+            "w": 213,
+            "h": 165
+          },
+          "anchor": {
+            "x": 432,
+            "y": 268
+          }
+        },
+        {
+          "name": "tungau_kosong_3",
+          "source": {
+            "x": 576,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 617,
+            "y": 106,
+            "w": 205,
+            "h": 163
+          },
+          "anchor": {
+            "x": 720,
+            "y": 268
+          }
+        },
+        {
+          "name": "tungau_kosong_4",
+          "source": {
+            "x": 864,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 908,
+            "y": 103,
+            "w": 199,
+            "h": 166
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 268
+          }
+        }
+      ]
+    },
+    {
+      "name": "patung_penjaga",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "patung_penjaga_1",
+          "source": {
+            "x": 0,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 69,
+            "y": 313,
+            "w": 149,
+            "h": 244
+          },
+          "anchor": {
+            "x": 144,
+            "y": 556
+          }
+        },
+        {
+          "name": "patung_penjaga_2",
+          "source": {
+            "x": 288,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 348,
+            "y": 310,
+            "w": 168,
+            "h": 247
+          },
+          "anchor": {
+            "x": 432,
+            "y": 556
+          }
+        },
+        {
+          "name": "patung_penjaga_3",
+          "source": {
+            "x": 576,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 639,
+            "y": 313,
+            "w": 162,
+            "h": 244
+          },
+          "anchor": {
+            "x": 720,
+            "y": 556
+          }
+        },
+        {
+          "name": "patung_penjaga_4",
+          "source": {
+            "x": 864,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 915,
+            "y": 305,
+            "w": 186,
+            "h": 252
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 556
+          }
+        }
+      ]
+    },
+    {
+      "name": "angin_kering",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "angin_kering_1",
+          "source": {
+            "x": 0,
+            "y": 576,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 67,
+            "y": 751,
+            "w": 154,
+            "h": 94
+          },
+          "anchor": {
+            "x": 144,
+            "y": 844
+          }
+        },
+        {
+          "name": "angin_kering_2",
+          "source": {
+            "x": 288,
+            "y": 576,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 336,
+            "y": 698,
+            "w": 192,
+            "h": 147
+          },
+          "anchor": {
+            "x": 432,
+            "y": 844
+          }
+        },
+        {
+          "name": "angin_kering_3",
+          "source": {
+            "x": 576,
+            "y": 576,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 621,
+            "y": 667,
+            "w": 197,
+            "h": 178
+          },
+          "anchor": {
+            "x": 720,
+            "y": 844
+          }
+        },
+        {
+          "name": "angin_kering_4",
+          "source": {
+            "x": 864,
+            "y": 576,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 901,
+            "y": 654,
+            "w": 214,
+            "h": 191
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 844
+          }
+        }
+      ]
+    },
+    {
+      "name": "ngengat_lilin",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "ngengat_lilin_1",
+          "source": {
+            "x": 0,
+            "y": 864,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 48,
+            "y": 945,
+            "w": 192,
+            "h": 188
+          },
+          "anchor": {
+            "x": 144,
+            "y": 1132
+          }
+        },
+        {
+          "name": "ngengat_lilin_2",
+          "source": {
+            "x": 288,
+            "y": 864,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 311,
+            "y": 985,
+            "w": 241,
+            "h": 148
+          },
+          "anchor": {
+            "x": 432,
+            "y": 1132
+          }
+        },
+        {
+          "name": "ngengat_lilin_3",
+          "source": {
+            "x": 576,
+            "y": 864,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 606,
+            "y": 944,
+            "w": 228,
+            "h": 189
+          },
+          "anchor": {
+            "x": 720,
+            "y": 1132
+          }
+        },
+        {
+          "name": "ngengat_lilin_4",
+          "source": {
+            "x": 864,
+            "y": 864,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 898,
+            "y": 946,
+            "w": 219,
+            "h": 187
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 1132
+          }
+        }
+      ]
+    }
+  ]
+}

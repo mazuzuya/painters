@@ -1,0 +1,6073 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "id": "garden",
+   "name": "The Clockwork Garden",
+   "owner": "ai",
+   "pigment": "ungu",
+   "areas": [
+    {
+     "id": "taman_bawah",
+     "name": "Taman Bawah",
+     "image": "assets/inkbound/areas/taman_bawah.webp"
+    },
+    {
+     "id": "menara_gir",
+     "name": "Menara Gir",
+     "image": "assets/inkbound/areas/menara_gir.webp"
+    },
+    {
+     "id": "kebun_langit",
+     "name": "Kebun Langit",
+     "image": "assets/inkbound/areas/kebun_langit.webp"
+    },
+    {
+     "id": "jejak_ungu",
+     "name": "Jejak Ungu",
+     "image": "assets/inkbound/areas/jejak_ungu.webp",
+     "bonus": true
+    }
+   ]
+  },
+  {
+   "id": "gallery",
+   "name": "Frozen Gallery",
+   "owner": "ai",
+   "pigment": "biru",
+   "areas": [
+    {
+     "id": "lobi_beku",
+     "name": "Lobi Beku",
+     "image": "assets/inkbound/areas/lobi_beku.webp"
+    },
+    {
+     "id": "sayap_patung",
+     "name": "Sayap Patung",
+     "image": "assets/inkbound/areas/sayap_patung.webp"
+    },
+    {
+     "id": "ruang_cermin",
+     "name": "Ruang Cermin",
+     "image": "assets/inkbound/areas/ruang_cermin.webp"
+    },
+    {
+     "id": "jejak_biru",
+     "name": "Jejak Biru",
+     "image": "assets/inkbound/areas/jejak_biru.webp",
+     "bonus": true
+    }
+   ]
+  },
+  {
+   "id": "catacomb",
+   "name": "Candlewax Catacomb",
+   "owner": "ai",
+   "pigment": "merah",
+   "areas": [
+    {
+     "id": "lorong_sumbu",
+     "name": "Lorong Sumbu",
+     "image": "assets/inkbound/areas/lorong_sumbu.webp"
+    },
+    {
+     "id": "kapel_leleh",
+     "name": "Kapel Leleh",
+     "image": "assets/inkbound/areas/kapel_leleh.webp"
+    },
+    {
+     "id": "ruang_terlupa",
+     "name": "Ruang Terlupa",
+     "image": "assets/inkbound/areas/ruang_terlupa.webp"
+    },
+    {
+     "id": "jejak_merah",
+     "name": "Jejak Merah",
+     "image": "assets/inkbound/areas/jejak_merah.webp",
+     "bonus": true
+    }
+   ]
+  },
+  {
+   "id": "bazaar",
+   "name": "Bouncing Bazaar",
+   "owner": "ai",
+   "pigment": "kuning",
+   "areas": [
+    {
+     "id": "dermaga_balon",
+     "name": "Dermaga Balon",
+     "image": "assets/inkbound/areas/dermaga_balon.webp"
+    },
+    {
+     "id": "jalan_tenda",
+     "name": "Jalan Tenda",
+     "image": "assets/inkbound/areas/jalan_tenda.webp"
+    },
+    {
+     "id": "panggung_sirkus",
+     "name": "Panggung Sirkus",
+     "image": "assets/inkbound/areas/panggung_sirkus.webp"
+    },
+    {
+     "id": "jejak_kuning",
+     "name": "Jejak Kuning",
+     "image": "assets/inkbound/areas/jejak_kuning.webp",
+     "bonus": true
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "name": "Overgrown Library",
+   "owner": "ai",
+   "pigment": "hijau",
+   "areas": [
+    {
+     "id": "rak_bawah",
+     "name": "Rak Bawah",
+     "image": "assets/inkbound/areas/rak_bawah.webp"
+    },
+    {
+     "id": "tangga_akar",
+     "name": "Tangga Akar",
+     "image": "assets/inkbound/areas/tangga_akar.webp"
+    },
+    {
+     "id": "ruang_baca_langit",
+     "name": "Ruang Baca Langit",
+     "image": "assets/inkbound/areas/ruang_baca_langit.webp"
+    },
+    {
+     "id": "jejak_hijau",
+     "name": "Jejak Hijau",
+     "image": "assets/inkbound/areas/jejak_hijau.webp",
+     "bonus": true
+    }
+   ]
+  },
+  {
+   "id": "sketch",
+   "name": "The Unfinished Sketch",
+   "owner": "ai",
+   "pigment": "putih",
+   "areas": [
+    {
+     "id": "margin",
+     "name": "Margin",
+     "image": "assets/inkbound/areas/margin.webp"
+    },
+    {
+     "id": "coretan",
+     "name": "Coretan",
+     "image": "assets/inkbound/areas/coretan.webp"
+    },
+    {
+     "id": "halaman_kosong",
+     "name": "Halaman Kosong",
+     "image": "assets/inkbound/areas/halaman_kosong.webp"
+    }
+   ]
+  },
+  {
+   "id": "canvas",
+   "name": "The Blank Canvas",
+   "owner": "ai",
+   "pigment": "kosong",
+   "areas": [
+    {
+     "id": "kanvas_terakhir",
+     "name": "Kanvas Terakhir",
+     "image": "assets/inkbound/areas/gerbang_kanvas_retak.webp"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "lv_1",
+   "name": "Taman yang Lupa",
+   "group": "garden",
+   "owner": "ai",
+   "payload": {
+    "cols": 7,
+    "rows": 7,
+    "instances": [
+     {
+      "id": "i_1",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "i_2",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "i_3",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "i_4",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "i_5",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "i_6",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "i_7",
+      "defId": "def:lift",
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "link": "a"
+     },
+     {
+      "id": "i_8",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_9",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_10",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_11",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_12",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_13",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_14",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_15",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_16",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_17",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_18",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_19",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_20",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_21",
+      "defId": "def:portal",
+      "x": 3,
+      "y": 0
+     },
+     {
+      "id": "i_22",
+      "defId": "def:valve",
+      "x": 0,
+      "y": 3,
+      "link": "a"
+     },
+     {
+      "id": "i_23",
+      "defId": "def:well",
+      "x": 4,
+      "y": 3
+     },
+     {
+      "id": "i_24",
+      "defId": "def:channel",
+      "x": 0,
+      "y": 4
+     },
+     {
+      "id": "i_25",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 4
+     },
+     {
+      "id": "i_26",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 4
+     },
+     {
+      "id": "i_27",
+      "defId": "def:fragment",
+      "x": 4,
+      "y": 4
+     },
+     {
+      "id": "i_28",
+      "defId": "def:nero",
+      "x": 3,
+      "y": 6
+     },
+     {
+      "id": "i_29",
+      "defId": "def:momo",
+      "x": 4,
+      "y": 6
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "hint": "Lompati celah, lalu tembakkan tinta ke ukiran menuju katup!",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "valve",
+      "label": "Alirkan tinta ke katup"
+     },
+     {
+      "type": "ink",
+      "goal": 40,
+      "label": "Sisa tinta minimal 40%"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   },
+   "area": "taman_bawah",
+   "label": "1-1"
+  },
+  {
+   "id": "lv_2",
+   "name": "Persimpangan Gir",
+   "group": "garden",
+   "owner": "ai",
+   "payload": {
+    "cols": 7,
+    "rows": 7,
+    "instances": [
+     {
+      "id": "i_1",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "i_2",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "i_3",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "i_4",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "i_5",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "i_6",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "i_7",
+      "defId": "def:lift",
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "link": "a"
+     },
+     {
+      "id": "i_8",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_9",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_10",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_11",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_12",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_13",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_14",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_15",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_16",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_17",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_18",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_19",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_20",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_21",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_22",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_23",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_24",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_25",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_26",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_27",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_28",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_29",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_30",
+      "defId": "def:portal",
+      "x": 2,
+      "y": 0
+     },
+     {
+      "id": "i_31",
+      "defId": "def:gear",
+      "x": 0,
+      "y": 3,
+      "link": "a"
+     },
+     {
+      "id": "i_32",
+      "defId": "def:gate",
+      "x": 5,
+      "y": 3,
+      "link": "b"
+     },
+     {
+      "id": "i_33",
+      "defId": "def:fragment",
+      "x": 6,
+      "y": 3
+     },
+     {
+      "id": "i_34",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 4
+     },
+     {
+      "id": "i_35",
+      "defId": "def:plug",
+      "x": 1,
+      "y": 4
+     },
+     {
+      "id": "i_36",
+      "defId": "def:plug",
+      "x": 2,
+      "y": 4
+     },
+     {
+      "id": "i_37",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 4
+     },
+     {
+      "id": "i_38",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 4
+     },
+     {
+      "id": "i_39",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 4
+     },
+     {
+      "id": "i_40",
+      "defId": "def:channel",
+      "x": 6,
+      "y": 4
+     },
+     {
+      "id": "i_41",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 5
+     },
+     {
+      "id": "i_42",
+      "defId": "def:valve",
+      "x": 4,
+      "y": 5,
+      "link": "b"
+     },
+     {
+      "id": "i_43",
+      "defId": "def:nero",
+      "x": 2,
+      "y": 6
+     },
+     {
+      "id": "i_44",
+      "defId": "def:momo",
+      "x": 3,
+      "y": 6
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 3,
+    "boss": false,
+    "hint": "Ukiran ke gir tersumbat tinta tua. Tukar ke MOMO dan sapu sumbatannya!",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "gear",
+      "label": "Putar gir dengan tinta"
+     },
+     {
+      "type": "dust",
+      "goal": 3,
+      "label": "Kumpulkan Memory Dust 3"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   },
+   "area": "taman_bawah",
+   "label": "1-2"
+  },
+  {
+   "id": "lv_3",
+   "name": "Jembatan yang Dulu Ada",
+   "group": "garden",
+   "owner": "ai",
+   "payload": {
+    "cols": 7,
+    "rows": 7,
+    "instances": [
+     {
+      "id": "i_1",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_2",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_3",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_4",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_5",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_6",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_7",
+      "defId": "def:memory",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_8",
+      "defId": "def:memory",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_9",
+      "defId": "def:memory",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_10",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_11",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_12",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_13",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_14",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_15",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_16",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_17",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_18",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_19",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_20",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_21",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_22",
+      "defId": "def:portal",
+      "x": 3,
+      "y": 0
+     },
+     {
+      "id": "i_23",
+      "defId": "def:fragment",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "id": "i_24",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 5
+     },
+     {
+      "id": "i_25",
+      "defId": "def:plug",
+      "x": 1,
+      "y": 5
+     },
+     {
+      "id": "i_26",
+      "defId": "def:plug",
+      "x": 2,
+      "y": 5
+     },
+     {
+      "id": "i_27",
+      "defId": "def:well",
+      "x": 5,
+      "y": 5
+     },
+     {
+      "id": "i_28",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 6
+     },
+     {
+      "id": "i_29",
+      "defId": "def:nero",
+      "x": 2,
+      "y": 6
+     },
+     {
+      "id": "i_30",
+      "defId": "def:momo",
+      "x": 4,
+      "y": 6
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 4,
+    "boss": false,
+    "hint": "Jembatan ini hanya ada di masa lalu. MOMO membuka Kenangan, NERO melukis lalu mengunci!",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "bridge",
+      "label": "Perbaiki jembatan Kenangan"
+     },
+     {
+      "type": "dust",
+      "goal": 4,
+      "label": "Kumpulkan Memory Dust 4"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   },
+   "area": "taman_bawah",
+   "label": "1-3"
+  },
+  {
+   "id": "lv_4",
+   "name": "Ekonomi Debu",
+   "group": "garden",
+   "owner": "ai",
+   "payload": {
+    "cols": 7,
+    "rows": 7,
+    "instances": [
+     {
+      "id": "i_1",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "i_2",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "i_3",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "i_4",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "i_5",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_6",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_7",
+      "defId": "def:lift",
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "link": "c"
+     },
+     {
+      "id": "i_8",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_9",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_10",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_11",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_12",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_13",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_14",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_15",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_16",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_17",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_18",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_19",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_20",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_21",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_22",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_23",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_24",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_25",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_26",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_27",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_28",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_29",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_30",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_31",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_32",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_33",
+      "defId": "def:portal",
+      "x": 3,
+      "y": 0,
+      "link": "c"
+     },
+     {
+      "id": "i_34",
+      "defId": "def:fragment",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "id": "i_35",
+      "defId": "def:well-dry",
+      "x": 0,
+      "y": 2,
+      "link": "c"
+     },
+     {
+      "id": "i_36",
+      "defId": "def:pump",
+      "x": 6,
+      "y": 2,
+      "link": "c",
+      "cost": 3
+     },
+     {
+      "id": "i_37",
+      "defId": "def:channel",
+      "x": 0,
+      "y": 3
+     },
+     {
+      "id": "i_38",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 3
+     },
+     {
+      "id": "i_39",
+      "defId": "def:valve",
+      "x": 2,
+      "y": 3,
+      "link": "b"
+     },
+     {
+      "id": "i_40",
+      "defId": "def:gate",
+      "x": 3,
+      "y": 4,
+      "link": "b"
+     },
+     {
+      "id": "i_41",
+      "defId": "def:plate",
+      "x": 0,
+      "y": 5,
+      "link": "b"
+     },
+     {
+      "id": "i_42",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 6
+     },
+     {
+      "id": "i_43",
+      "defId": "def:plug",
+      "x": 1,
+      "y": 6
+     },
+     {
+      "id": "i_44",
+      "defId": "def:plug",
+      "x": 2,
+      "y": 6
+     },
+     {
+      "id": "i_45",
+      "defId": "def:nero",
+      "x": 3,
+      "y": 6
+     },
+     {
+      "id": "i_46",
+      "defId": "def:momo",
+      "x": 5,
+      "y": 6
+     }
+    ],
+    "startInk": 25,
+    "dustGoal": 5,
+    "boss": false,
+    "hint": "Tinta tinggal sedikit! Biarkan MOMO menahan pelat (tahan potretnya), lalu hidupkan pompa dengan Dust.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "pump",
+      "label": "Hidupkan pompa kuno"
+     },
+     {
+      "type": "dust",
+      "goal": 5,
+      "label": "Kumpulkan Memory Dust 5"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   },
+   "area": "taman_bawah",
+   "label": "1-4"
+  },
+  {
+   "id": "lv_5",
+   "name": "Bayangan Si Kosong",
+   "group": "garden",
+   "owner": "ai",
+   "payload": {
+    "cols": 7,
+    "rows": 7,
+    "instances": [
+     {
+      "id": "i_1",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_2",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_3",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_4",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_5",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_6",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_7",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "i_8",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_9",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_10",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_11",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_12",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_13",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_14",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "i_15",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_16",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_17",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_18",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_19",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_20",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_21",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "i_22",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_23",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_24",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_25",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_26",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_27",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_28",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "i_29",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_30",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_31",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_32",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_33",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_34",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_35",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "i_36",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_37",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_38",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_39",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_40",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_41",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_42",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "i_43",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_44",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_45",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_46",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_47",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_48",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_49",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "i_50",
+      "defId": "def:seal",
+      "x": 0,
+      "y": 0
+     },
+     {
+      "id": "i_51",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 0
+     },
+     {
+      "id": "i_52",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 0
+     },
+     {
+      "id": "i_53",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 0
+     },
+     {
+      "id": "i_54",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 0
+     },
+     {
+      "id": "i_55",
+      "defId": "def:seal",
+      "x": 6,
+      "y": 0
+     },
+     {
+      "id": "i_56",
+      "defId": "def:portal",
+      "x": 3,
+      "y": 1,
+      "link": "a"
+     },
+     {
+      "id": "i_57",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 2
+     },
+     {
+      "id": "i_58",
+      "defId": "def:plug",
+      "x": 6,
+      "y": 2
+     },
+     {
+      "id": "i_59",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 3
+     },
+     {
+      "id": "i_60",
+      "defId": "def:core",
+      "x": 3,
+      "y": 3,
+      "link": "a",
+      "cost": 4
+     },
+     {
+      "id": "i_61",
+      "defId": "def:plug",
+      "x": 6,
+      "y": 3
+     },
+     {
+      "id": "i_62",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 4
+     },
+     {
+      "id": "i_63",
+      "defId": "def:well",
+      "x": 3,
+      "y": 4
+     },
+     {
+      "id": "i_64",
+      "defId": "def:plug",
+      "x": 6,
+      "y": 4
+     },
+     {
+      "id": "i_65",
+      "defId": "def:nero",
+      "x": 2,
+      "y": 5
+     },
+     {
+      "id": "i_66",
+      "defId": "def:momo",
+      "x": 4,
+      "y": 5
+     },
+     {
+      "id": "i_67",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 6
+     },
+     {
+      "id": "i_68",
+      "defId": "def:seal",
+      "x": 3,
+      "y": 6
+     },
+     {
+      "id": "i_69",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 6
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 6,
+    "boss": true,
+    "hint": "Si Kosong menghapus peta! Lukis lalu kunci ketiga segel sebelum terhapus.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "seals",
+      "label": "Kunci ketiga segel"
+     },
+     {
+      "type": "dust",
+      "goal": 6,
+      "label": "Kumpulkan Memory Dust 6"
+     },
+     {
+      "type": "nofall",
+      "label": "Jangan jatuh sekali pun"
+     }
+    ]
+   },
+   "area": "taman_bawah",
+   "label": "1-5"
+  },
+  {
+   "id": "lv_6",
+   "name": "Gigi yang Berputar",
+   "group": "garden",
+   "owner": "ai",
+   "area": "menara_gir",
+   "label": "1-6",
+   "payload": {
+    "cols": 9,
+    "rows": 5,
+    "instances": [
+     {
+      "id": "lv_6_1",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_6_2",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_6_3",
+      "defId": "def:lift",
+      "x": 8,
+      "y": 1,
+      "z": 0,
+      "link": "a"
+     },
+     {
+      "id": "lv_6_4",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_6_5",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_6_6",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_6_7",
+      "defId": "def:lift",
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "link": "a"
+     },
+     {
+      "id": "lv_6_8",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_6_9",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_6_10",
+      "defId": "def:lift",
+      "x": 6,
+      "y": 2,
+      "z": 0,
+      "link": "b"
+     },
+     {
+      "id": "lv_6_11",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_6_12",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_6_13",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_6_14",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_6_15",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_6_16",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_6_17",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_6_18",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_6_19",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_6_20",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_6_21",
+      "defId": "def:portal",
+      "x": 7,
+      "y": 0
+     },
+     {
+      "id": "lv_6_22",
+      "defId": "def:rotor",
+      "x": 4,
+      "y": 3,
+      "link": "a",
+      "link2": "b"
+     },
+     {
+      "id": "lv_6_23",
+      "defId": "def:rotor",
+      "x": 7,
+      "y": 3,
+      "link": "a",
+      "link2": "b"
+     },
+     {
+      "id": "lv_6_24",
+      "defId": "def:fragment",
+      "x": 2,
+      "y": 4
+     },
+     {
+      "id": "lv_6_25",
+      "defId": "def:nero",
+      "x": 0,
+      "y": 4
+     },
+     {
+      "id": "lv_6_26",
+      "defId": "def:momo",
+      "x": 1,
+      "y": 4
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 2,
+    "hintWho": "tuan_gir",
+    "hint": "Gir putar membalik lift setiap kali tinta datang. Satu sisi naik, sisi lain turun!",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "rotor",
+      "label": "Putar gir dengan tinta"
+     },
+     {
+      "type": "ink",
+      "goal": 60,
+      "label": "Sisa tinta minimal 60%"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_7",
+   "name": "Tekanan Ganda",
+   "group": "garden",
+   "owner": "ai",
+   "area": "menara_gir",
+   "label": "1-7",
+   "payload": {
+    "cols": 6,
+    "rows": 6,
+    "instances": [
+     {
+      "id": "lv_7_1",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_7_2",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_7_3",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_7_4",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_7_5",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_7_6",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_7_7",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_7_8",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_7_9",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_7_10",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_7_11",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_7_12",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_7_13",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_7_14",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_7_15",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_7_16",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_7_17",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_7_18",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_7_19",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_7_20",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_7_21",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_7_22",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_7_23",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_7_24",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_7_25",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_7_26",
+      "defId": "def:portal",
+      "x": 4,
+      "y": 0
+     },
+     {
+      "id": "lv_7_27",
+      "defId": "def:plate",
+      "x": 5,
+      "y": 1,
+      "link": "a"
+     },
+     {
+      "id": "lv_7_28",
+      "defId": "def:gate",
+      "x": 3,
+      "y": 2,
+      "link": "a+b"
+     },
+     {
+      "id": "lv_7_29",
+      "defId": "def:valve",
+      "x": 5,
+      "y": 3,
+      "link": "b"
+     },
+     {
+      "id": "lv_7_30",
+      "defId": "def:plate",
+      "x": 1,
+      "y": 4,
+      "link": "a"
+     },
+     {
+      "id": "lv_7_31",
+      "defId": "def:plug",
+      "x": 5,
+      "y": 4
+     },
+     {
+      "id": "lv_7_32",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 5
+     },
+     {
+      "id": "lv_7_33",
+      "defId": "def:fragment",
+      "x": 0,
+      "y": 3
+     },
+     {
+      "id": "lv_7_34",
+      "defId": "def:nero",
+      "x": 2,
+      "y": 5
+     },
+     {
+      "id": "lv_7_35",
+      "defId": "def:momo",
+      "x": 3,
+      "y": 5
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 2,
+    "hintWho": "tuan_gir",
+    "hint": "Gerbang ganda butuh pelat DAN katup sekaligus. Tahan potret untuk menyuruh satu karakter menunggu.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "valve",
+      "label": "Alirkan tinta ke katup"
+     },
+     {
+      "type": "dust",
+      "goal": 1,
+      "label": "Sapu sumbatan tinta tua"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_8",
+   "name": "Tungau di Pipa",
+   "group": "garden",
+   "owner": "ai",
+   "area": "menara_gir",
+   "label": "1-8",
+   "payload": {
+    "cols": 8,
+    "rows": 6,
+    "instances": [
+     {
+      "id": "lv_8_1",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_8_2",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_8_3",
+      "defId": "def:lift",
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "link": "a"
+     },
+     {
+      "id": "lv_8_4",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_8_5",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_8_6",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_8_7",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_8_8",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_8_9",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_8_10",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_8_11",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_8_12",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_8_13",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_8_14",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_8_15",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_8_16",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_8_17",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_8_18",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_8_19",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_8_20",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_8_21",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_8_22",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_8_23",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_8_24",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_8_25",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_8_26",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_8_27",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_8_28",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_8_29",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_8_30",
+      "defId": "def:portal",
+      "x": 6,
+      "y": 0
+     },
+     {
+      "id": "lv_8_31",
+      "defId": "def:valve",
+      "x": 0,
+      "y": 3,
+      "link": "a"
+     },
+     {
+      "id": "lv_8_32",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 3
+     },
+     {
+      "id": "lv_8_33",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 3
+     },
+     {
+      "id": "lv_8_34",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 3
+     },
+     {
+      "id": "lv_8_35",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 3
+     },
+     {
+      "id": "lv_8_36",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 3
+     },
+     {
+      "id": "lv_8_37",
+      "defId": "def:channel",
+      "x": 6,
+      "y": 3
+     },
+     {
+      "id": "lv_8_38",
+      "defId": "def:mite",
+      "x": 7,
+      "y": 3
+     },
+     {
+      "id": "lv_8_39",
+      "defId": "def:fragment",
+      "x": 0,
+      "y": 5
+     },
+     {
+      "id": "lv_8_40",
+      "defId": "def:nero",
+      "x": 5,
+      "y": 5
+     },
+     {
+      "id": "lv_8_41",
+      "defId": "def:momo",
+      "x": 4,
+      "y": 5
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 2,
+    "miteStep": 0.5,
+    "hintWho": "momo",
+    "hint": "Tungau Kosong memakan tinta basah! Kunci tintanya dengan Ink Lock atau sapu tungaunya.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "valve",
+      "label": "Alirkan tinta ke katup"
+     },
+     {
+      "type": "nobite",
+      "label": "Jangan biarkan tungau makan tinta"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_9",
+   "name": "Gema Pertama",
+   "group": "garden",
+   "owner": "ai",
+   "area": "menara_gir",
+   "label": "1-9",
+   "payload": {
+    "cols": 8,
+    "rows": 7,
+    "instances": [
+     {
+      "id": "lv_9_1",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_9_2",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_9_3",
+      "defId": "def:lift",
+      "x": 6,
+      "y": 1,
+      "z": 0,
+      "link": "b"
+     },
+     {
+      "id": "lv_9_4",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_9_5",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_9_6",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_9_7",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_9_8",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_9_9",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_9_10",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_9_11",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_9_12",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_9_13",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_9_14",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_9_15",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_9_16",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_9_17",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_9_18",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_9_19",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_9_20",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_9_21",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_9_22",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_9_23",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_9_24",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_9_25",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_9_26",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_9_27",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_9_28",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_9_29",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_9_30",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_9_31",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_9_32",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_9_33",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_9_34",
+      "defId": "def:portal",
+      "x": 7,
+      "y": 0
+     },
+     {
+      "id": "lv_9_35",
+      "defId": "def:gate",
+      "x": 4,
+      "y": 2,
+      "link": "a"
+     },
+     {
+      "id": "lv_9_36",
+      "defId": "def:valve",
+      "x": 0,
+      "y": 4,
+      "link": "a"
+     },
+     {
+      "id": "lv_9_37",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 4
+     },
+     {
+      "id": "lv_9_38",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 4
+     },
+     {
+      "id": "lv_9_39",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 4
+     },
+     {
+      "id": "lv_9_40",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 4
+     },
+     {
+      "id": "lv_9_41",
+      "defId": "def:pump",
+      "x": 5,
+      "y": 5,
+      "link": "b",
+      "cost": 3
+     },
+     {
+      "id": "lv_9_42",
+      "defId": "def:fragment",
+      "x": 0,
+      "y": 6
+     },
+     {
+      "id": "lv_9_43",
+      "defId": "def:nero",
+      "x": 2,
+      "y": 6
+     },
+     {
+      "id": "lv_9_44",
+      "defId": "def:momo",
+      "x": 3,
+      "y": 6
+     }
+    ],
+    "startInk": 25,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 5,
+    "hintWho": "tuan_gir",
+    "hint": "Tinta cuma cukup sekali! Sapu tinta jadi Dust, hidupkan pompa, lalu Rewind gema katup untuk membuka gerbang.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "pump",
+      "label": "Hidupkan pompa kuno"
+     },
+     {
+      "type": "dust",
+      "goal": 5,
+      "label": "Kumpulkan Memory Dust 5"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_10",
+   "name": "Jantung Menara",
+   "group": "garden",
+   "owner": "ai",
+   "area": "menara_gir",
+   "label": "1-10",
+   "payload": {
+    "cols": 8,
+    "rows": 7,
+    "instances": [
+     {
+      "id": "lv_10_1",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "lv_10_2",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 0,
+      "z": 1
+     },
+     {
+      "id": "lv_10_3",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "lv_10_4",
+      "defId": "def:lift",
+      "x": 5,
+      "y": 2,
+      "z": 1,
+      "link": "a"
+     },
+     {
+      "id": "lv_10_5",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_10_6",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_10_7",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_10_8",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_10_9",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_10_10",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_10_11",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_10_12",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_10_13",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_10_14",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_10_15",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_10_16",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_10_17",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_10_18",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_10_19",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_10_20",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_10_21",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_10_22",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_10_23",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_10_24",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_10_25",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_10_26",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_10_27",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_10_28",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_10_29",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_10_30",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_10_31",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_10_32",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_10_33",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_10_34",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_10_35",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_10_36",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_10_37",
+      "defId": "def:portal",
+      "x": 6,
+      "y": 0
+     },
+     {
+      "id": "lv_10_38",
+      "defId": "def:gate",
+      "x": 5,
+      "y": 1,
+      "link": "b"
+     },
+     {
+      "id": "lv_10_39",
+      "defId": "def:pump",
+      "x": 2,
+      "y": 4,
+      "link": "b",
+      "cost": 2
+     },
+     {
+      "id": "lv_10_40",
+      "defId": "def:valve",
+      "x": 0,
+      "y": 5,
+      "link": "a"
+     },
+     {
+      "id": "lv_10_41",
+      "defId": "def:smudge",
+      "x": 1,
+      "y": 5
+     },
+     {
+      "id": "lv_10_42",
+      "defId": "def:plug",
+      "x": 2,
+      "y": 5
+     },
+     {
+      "id": "lv_10_43",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 5
+     },
+     {
+      "id": "lv_10_44",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 5
+     },
+     {
+      "id": "lv_10_45",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 5
+     },
+     {
+      "id": "lv_10_46",
+      "defId": "def:channel",
+      "x": 6,
+      "y": 5
+     },
+     {
+      "id": "lv_10_47",
+      "defId": "def:mite",
+      "x": 7,
+      "y": 5
+     },
+     {
+      "id": "lv_10_48",
+      "defId": "def:fragment",
+      "x": 7,
+      "y": 3
+     },
+     {
+      "id": "lv_10_49",
+      "defId": "def:nero",
+      "x": 4,
+      "y": 6
+     },
+     {
+      "id": "lv_10_50",
+      "defId": "def:momo",
+      "x": 5,
+      "y": 6
+     }
+    ],
+    "startInk": 60,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 4,
+    "miteStep": 0.7,
+    "hintWho": "tuan_gir",
+    "hint": "Jantung menara: katup, noda, tungau, dan pompa. Kunci tinta dulu sebelum tungau menghabiskannya!",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "valve",
+      "label": "Alirkan tinta ke katup"
+     },
+     {
+      "type": "ink",
+      "goal": 25,
+      "label": "Sisa tinta minimal 25%"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_11",
+   "name": "Pulau Terapung",
+   "group": "garden",
+   "owner": "ai",
+   "area": "kebun_langit",
+   "label": "1-11",
+   "payload": {
+    "cols": 9,
+    "rows": 7,
+    "instances": [
+     {
+      "id": "lv_11_1",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_11_2",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_11_3",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_11_4",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_11_5",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_11_6",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_11_7",
+      "defId": "def:memory",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_11_8",
+      "defId": "def:memory",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_11_9",
+      "defId": "def:memory",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_11_10",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_11_11",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_11_12",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_11_13",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_11_14",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_11_15",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_11_16",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_11_17",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_11_18",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_11_19",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_11_20",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_11_21",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_11_22",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_11_23",
+      "defId": "def:portal",
+      "x": 7,
+      "y": 0
+     },
+     {
+      "id": "lv_11_24",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 5
+     },
+     {
+      "id": "lv_11_25",
+      "defId": "def:plug",
+      "x": 1,
+      "y": 5
+     },
+     {
+      "id": "lv_11_26",
+      "defId": "def:well",
+      "x": 3,
+      "y": 5
+     },
+     {
+      "id": "lv_11_27",
+      "defId": "def:fragment",
+      "x": 8,
+      "y": 0
+     },
+     {
+      "id": "lv_11_28",
+      "defId": "def:nero",
+      "x": 2,
+      "y": 6
+     },
+     {
+      "id": "lv_11_29",
+      "defId": "def:momo",
+      "x": 1,
+      "y": 6
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 6,
+    "hintWho": "momo",
+    "hint": "Dua pulau. Jembatan pertama hanya ada di Kenangan, jembatan kedua harus dilukis dari nol.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "bridge",
+      "label": "Perbaiki jembatan Kenangan"
+     },
+     {
+      "type": "dust",
+      "goal": 2,
+      "label": "Kumpulkan Memory Dust 2"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_12",
+   "name": "Air Terjun Tinta",
+   "group": "garden",
+   "owner": "ai",
+   "area": "kebun_langit",
+   "label": "1-12",
+   "payload": {
+    "cols": 8,
+    "rows": 9,
+    "instances": [
+     {
+      "id": "lv_12_1",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 0,
+      "z": 2
+     },
+     {
+      "id": "lv_12_2",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 0,
+      "z": 2
+     },
+     {
+      "id": "lv_12_3",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 0,
+      "z": 2
+     },
+     {
+      "id": "lv_12_4",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 2
+     },
+     {
+      "id": "lv_12_5",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 0,
+      "z": 2
+     },
+     {
+      "id": "lv_12_6",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 0,
+      "z": 2
+     },
+     {
+      "id": "lv_12_7",
+      "defId": "def:lift",
+      "x": 6,
+      "y": 0,
+      "z": 2,
+      "link": "a"
+     },
+     {
+      "id": "lv_12_8",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 0,
+      "z": 2
+     },
+     {
+      "id": "lv_12_9",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 1,
+      "z": 1
+     },
+     {
+      "id": "lv_12_10",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 1,
+      "z": 2
+     },
+     {
+      "id": "lv_12_11",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 1,
+      "z": 2
+     },
+     {
+      "id": "lv_12_12",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_12_13",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 2,
+      "z": 1
+     },
+     {
+      "id": "lv_12_14",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_12_15",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 1
+     },
+     {
+      "id": "lv_12_16",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_12_17",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 1
+     },
+     {
+      "id": "lv_12_18",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_12_19",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 1
+     },
+     {
+      "id": "lv_12_20",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_12_21",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_12_22",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_12_23",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_12_24",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_12_25",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_12_26",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_12_27",
+      "defId": "def:portal",
+      "x": 7,
+      "y": 0
+     },
+     {
+      "id": "lv_12_28",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 0
+     },
+     {
+      "id": "lv_12_29",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 1
+     },
+     {
+      "id": "lv_12_30",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 2
+     },
+     {
+      "id": "lv_12_31",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 3
+     },
+     {
+      "id": "lv_12_32",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 4
+     },
+     {
+      "id": "lv_12_33",
+      "defId": "def:plug",
+      "x": 5,
+      "y": 5
+     },
+     {
+      "id": "lv_12_34",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 6
+     },
+     {
+      "id": "lv_12_35",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 7
+     },
+     {
+      "id": "lv_12_36",
+      "defId": "def:valve",
+      "x": 5,
+      "y": 8,
+      "link": "a"
+     },
+     {
+      "id": "lv_12_37",
+      "defId": "def:fragment",
+      "x": 7,
+      "y": 1
+     },
+     {
+      "id": "lv_12_38",
+      "defId": "def:nero",
+      "x": 0,
+      "y": 8
+     },
+     {
+      "id": "lv_12_39",
+      "defId": "def:momo",
+      "x": 1,
+      "y": 8
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 2,
+    "hintWho": "tuan_gir",
+    "hint": "Tinta mengalir turun. Panjat ke puncak, lukis air terjunnya, lalu buka sumbatan di tengah.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "valve",
+      "label": "Alirkan tinta ke katup"
+     },
+     {
+      "type": "ink",
+      "goal": 80,
+      "label": "Sisa tinta minimal 80%"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_13",
+   "name": "Katup Rakus",
+   "group": "garden",
+   "owner": "ai",
+   "area": "kebun_langit",
+   "label": "1-13",
+   "payload": {
+    "cols": 9,
+    "rows": 6,
+    "instances": [
+     {
+      "id": "lv_13_1",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_13_2",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_13_3",
+      "defId": "def:lift",
+      "x": 7,
+      "y": 1,
+      "z": 0,
+      "link": "b"
+     },
+     {
+      "id": "lv_13_4",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_13_5",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_13_6",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_13_7",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_13_8",
+      "defId": "def:memory",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_13_9",
+      "defId": "def:memory",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_13_10",
+      "defId": "def:memory",
+      "x": 6,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_13_11",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_13_12",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_13_13",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_13_14",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_13_15",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_13_16",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_13_17",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_13_18",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_13_19",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_13_20",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_13_21",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_13_22",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_13_23",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_13_24",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_13_25",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_13_26",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_13_27",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_13_28",
+      "defId": "def:portal",
+      "x": 8,
+      "y": 0
+     },
+     {
+      "id": "lv_13_29",
+      "defId": "def:channel",
+      "x": 0,
+      "y": 4
+     },
+     {
+      "id": "lv_13_30",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 4
+     },
+     {
+      "id": "lv_13_31",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 4
+     },
+     {
+      "id": "lv_13_32",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 4
+     },
+     {
+      "id": "lv_13_33",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 4
+     },
+     {
+      "id": "lv_13_34",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 4
+     },
+     {
+      "id": "lv_13_35",
+      "defId": "def:pump",
+      "x": 3,
+      "y": 5,
+      "link": "b",
+      "cost": 3,
+      "greedy": true
+     },
+     {
+      "id": "lv_13_36",
+      "defId": "def:fragment",
+      "x": 0,
+      "y": 2
+     },
+     {
+      "id": "lv_13_37",
+      "defId": "def:nero",
+      "x": 1,
+      "y": 5
+     },
+     {
+      "id": "lv_13_38",
+      "defId": "def:momo",
+      "x": 0,
+      "y": 5
+     }
+    ],
+    "startInk": 55,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 7,
+    "hintWho": "momo",
+    "hint": "Pompa rakus menelan SEMUA Dust yang kubawa. Bawa tepat 3, sisakan untuk membuka Kenangan!",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "pump",
+      "label": "Hidupkan pompa rakus"
+     },
+     {
+      "type": "flag",
+      "key": "bridge",
+      "label": "Perbaiki jembatan Kenangan"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_14",
+   "name": "Taman yang Diingat",
+   "group": "garden",
+   "owner": "ai",
+   "area": "kebun_langit",
+   "label": "1-14",
+   "payload": {
+    "cols": 10,
+    "rows": 5,
+    "instances": [
+     {
+      "id": "lv_14_1",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_14_2",
+      "defId": "def:stone",
+      "x": 9,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_14_3",
+      "defId": "def:fade",
+      "x": 8,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_14_4",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_5",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_6",
+      "defId": "def:memory",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_7",
+      "defId": "def:memory",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_8",
+      "defId": "def:memory",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_9",
+      "defId": "def:memory",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_10",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_11",
+      "defId": "def:fade",
+      "x": 7,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_12",
+      "defId": "def:fade",
+      "x": 8,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_14_13",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_14_14",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_14_15",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_14_16",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_14_17",
+      "defId": "def:portal",
+      "x": 9,
+      "y": 0
+     },
+     {
+      "id": "lv_14_18",
+      "defId": "def:fragment",
+      "x": 6,
+      "y": 2
+     },
+     {
+      "id": "lv_14_19",
+      "defId": "def:nero",
+      "x": 0,
+      "y": 3
+     },
+     {
+      "id": "lv_14_20",
+      "defId": "def:momo",
+      "x": 1,
+      "y": 3
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "memoryCycle": 4,
+    "par": 0,
+    "hintWho": "momo",
+    "hint": "Taman ini berganti antara Sekarang dan Kenangan tiap 4 detik. Ubin pucat hilang saat Kenangan muncul!",
+    "objectives": [
+     {
+      "type": "nofall",
+      "label": "Jangan jatuh sekali pun"
+     },
+     {
+      "type": "par",
+      "goal": 0,
+      "label": "Tanpa memakai skill"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_15",
+   "name": "Gerbang Warna",
+   "group": "garden",
+   "owner": "ai",
+   "area": "kebun_langit",
+   "label": "1-15",
+   "payload": {
+    "cols": 10,
+    "rows": 5,
+    "instances": [
+     {
+      "id": "lv_15_1",
+      "defId": "def:lift",
+      "x": 8,
+      "y": 0,
+      "z": 0,
+      "link": "d"
+     },
+     {
+      "id": "lv_15_2",
+      "defId": "def:stone",
+      "x": 9,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_15_3",
+      "defId": "def:memory",
+      "x": 8,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_15_4",
+      "defId": "def:stone",
+      "x": 9,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_15_5",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_15_6",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_15_7",
+      "defId": "def:lift",
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "link": "b"
+     },
+     {
+      "id": "lv_15_8",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_15_9",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_15_10",
+      "defId": "def:lift",
+      "x": 5,
+      "y": 2,
+      "z": 0,
+      "link": "a"
+     },
+     {
+      "id": "lv_15_11",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_15_12",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_15_13",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_15_14",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_15_15",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_15_16",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_15_17",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_15_18",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_15_19",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_15_20",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_15_21",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_15_22",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_15_23",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_15_24",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_15_25",
+      "defId": "def:portal",
+      "x": 9,
+      "y": 0
+     },
+     {
+      "id": "lv_15_26",
+      "defId": "def:rotor",
+      "x": 1,
+      "y": 3,
+      "link": "x",
+      "link2": "b"
+     },
+     {
+      "id": "lv_15_27",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 4
+     },
+     {
+      "id": "lv_15_28",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 4
+     },
+     {
+      "id": "lv_15_29",
+      "defId": "def:channel",
+      "x": 6,
+      "y": 4
+     },
+     {
+      "id": "lv_15_30",
+      "defId": "def:valve",
+      "x": 7,
+      "y": 4,
+      "link": "a"
+     },
+     {
+      "id": "lv_15_31",
+      "defId": "def:mite",
+      "x": 6,
+      "y": 4
+     },
+     {
+      "id": "lv_15_32",
+      "defId": "def:pump",
+      "x": 7,
+      "y": 3,
+      "link": "d",
+      "cost": 2,
+      "greedy": true
+     },
+     {
+      "id": "lv_15_33",
+      "defId": "def:fragment",
+      "x": 9,
+      "y": 1
+     },
+     {
+      "id": "lv_15_34",
+      "defId": "def:nero",
+      "x": 0,
+      "y": 4
+     },
+     {
+      "id": "lv_15_35",
+      "defId": "def:momo",
+      "x": 0,
+      "y": 3
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 8,
+    "miteStep": 0.6,
+    "hintWho": "tuan_gir",
+    "hint": "Ujian terakhir taman: gir, tungau, Kenangan, dan pompa rakus. Urutannya penting!",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "pump",
+      "label": "Hidupkan pompa rakus"
+     },
+     {
+      "type": "flag",
+      "key": "bridge",
+      "label": "Perbaiki jembatan Kenangan"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_boss1",
+   "name": "Penjaga Gir Kosong",
+   "group": "garden",
+   "owner": "ai",
+   "area": "kebun_langit",
+   "label": "1-16",
+   "payload": {
+    "cols": 9,
+    "rows": 9,
+    "instances": [
+     {
+      "id": "lv_boss1_1",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_2",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_3",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_4",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_5",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_6",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_7",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_8",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_9",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_10",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_11",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_12",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_13",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_14",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_15",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_16",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_17",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_18",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_19",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_20",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_21",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_22",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_23",
+      "defId": "def:lift",
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "link": "b"
+     },
+     {
+      "id": "lv_boss1_24",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_25",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_26",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_27",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_28",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_29",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_30",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_31",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_32",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_33",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_34",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_35",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_36",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_37",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_38",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_39",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_40",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_41",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_42",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_43",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_44",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_45",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_46",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_47",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_48",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_49",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_50",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_51",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_52",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_53",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_54",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_55",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_56",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_57",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_58",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_59",
+      "defId": "def:lift",
+      "x": 4,
+      "y": 6,
+      "z": 0,
+      "link": "c"
+     },
+     {
+      "id": "lv_boss1_60",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_61",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_62",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_63",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 6,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_64",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_65",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_66",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_67",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_68",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_69",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_70",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_71",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_72",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 7,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_73",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_74",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_75",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_76",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_77",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_78",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_79",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_80",
+      "defId": "def:stone",
+      "x": 7,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_81",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 8,
+      "z": 0
+     },
+     {
+      "id": "lv_boss1_82",
+      "defId": "def:seal",
+      "x": 0,
+      "y": 0,
+      "phase": 1
+     },
+     {
+      "id": "lv_boss1_83",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 0
+     },
+     {
+      "id": "lv_boss1_84",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 0
+     },
+     {
+      "id": "lv_boss1_85",
+      "defId": "def:seal",
+      "x": 8,
+      "y": 0,
+      "phase": 1
+     },
+     {
+      "id": "lv_boss1_86",
+      "defId": "def:channel",
+      "x": 6,
+      "y": 0
+     },
+     {
+      "id": "lv_boss1_87",
+      "defId": "def:channel",
+      "x": 7,
+      "y": 0
+     },
+     {
+      "id": "lv_boss1_88",
+      "defId": "def:seal",
+      "x": 4,
+      "y": 8,
+      "phase": 1
+     },
+     {
+      "id": "lv_boss1_89",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 8
+     },
+     {
+      "id": "lv_boss1_90",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 8
+     },
+     {
+      "id": "lv_boss1_91",
+      "defId": "def:seal",
+      "x": 2,
+      "y": 2,
+      "phase": 2
+     },
+     {
+      "id": "lv_boss1_92",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 2
+     },
+     {
+      "id": "lv_boss1_93",
+      "defId": "def:seal",
+      "x": 6,
+      "y": 2,
+      "phase": 2
+     },
+     {
+      "id": "lv_boss1_94",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 2
+     },
+     {
+      "id": "lv_boss1_95",
+      "defId": "def:seal",
+      "x": 1,
+      "y": 6,
+      "phase": 3
+     },
+     {
+      "id": "lv_boss1_96",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 6
+     },
+     {
+      "id": "lv_boss1_97",
+      "defId": "def:seal",
+      "x": 7,
+      "y": 6,
+      "phase": 3
+     },
+     {
+      "id": "lv_boss1_98",
+      "defId": "def:channel",
+      "x": 6,
+      "y": 6
+     },
+     {
+      "id": "lv_boss1_99",
+      "defId": "def:portal",
+      "x": 4,
+      "y": 1,
+      "link": "a"
+     },
+     {
+      "id": "lv_boss1_100",
+      "defId": "def:core",
+      "x": 4,
+      "y": 4,
+      "link": "a",
+      "cost": 5
+     },
+     {
+      "id": "lv_boss1_101",
+      "defId": "def:well",
+      "x": 3,
+      "y": 4
+     },
+     {
+      "id": "lv_boss1_102",
+      "defId": "def:well",
+      "x": 5,
+      "y": 4
+     },
+     {
+      "id": "lv_boss1_103",
+      "defId": "def:rotor",
+      "x": 8,
+      "y": 8,
+      "link": "b",
+      "link2": "c"
+     },
+     {
+      "id": "lv_boss1_104",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 3
+     },
+     {
+      "id": "lv_boss1_105",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 4
+     },
+     {
+      "id": "lv_boss1_106",
+      "defId": "def:plug",
+      "x": 0,
+      "y": 5
+     },
+     {
+      "id": "lv_boss1_107",
+      "defId": "def:smudge",
+      "x": 8,
+      "y": 3
+     },
+     {
+      "id": "lv_boss1_108",
+      "defId": "def:smudge",
+      "x": 8,
+      "y": 4
+     },
+     {
+      "id": "lv_boss1_109",
+      "defId": "def:plug",
+      "x": 8,
+      "y": 5
+     },
+     {
+      "id": "lv_boss1_110",
+      "defId": "def:fragment",
+      "x": 0,
+      "y": 8
+     },
+     {
+      "id": "lv_boss1_111",
+      "defId": "def:nero",
+      "x": 3,
+      "y": 5
+     },
+     {
+      "id": "lv_boss1_112",
+      "defId": "def:momo",
+      "x": 5,
+      "y": 5
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 8,
+    "boss": true,
+    "bossKind": "gir",
+    "par": 24,
+    "hintWho": "tuan_gir",
+    "hint": "Penjaga Gir Kosong! Kunci segel tiap fase sebelum terhapus, lalu segel dia dengan 5 Dust.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "seals",
+      "label": "Kunci segel di ketiga fase"
+     },
+     {
+      "type": "dust",
+      "goal": 8,
+      "label": "Kumpulkan Memory Dust 8"
+     },
+     {
+      "type": "nofall",
+      "label": "Jangan jatuh sekali pun"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_b1",
+   "name": "Kebun Rahasia",
+   "group": "garden",
+   "owner": "ai",
+   "area": "jejak_ungu",
+   "label": "1-B1",
+   "payload": {
+    "cols": 7,
+    "rows": 6,
+    "instances": [
+     {
+      "id": "lv_b1_1",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_2",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_3",
+      "defId": "def:lift",
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "link": "a"
+     },
+     {
+      "id": "lv_b1_4",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_5",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_6",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_7",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_8",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_9",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_10",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_11",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_12",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_13",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_14",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_15",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_16",
+      "defId": "def:stone",
+      "x": 6,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_17",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_18",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_19",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_20",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_21",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_22",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 4,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_23",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_24",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_25",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_26",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_27",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_28",
+      "defId": "def:stone",
+      "x": 5,
+      "y": 5,
+      "z": 0
+     },
+     {
+      "id": "lv_b1_29",
+      "defId": "def:portal",
+      "x": 6,
+      "y": 0
+     },
+     {
+      "id": "lv_b1_30",
+      "defId": "def:valve",
+      "x": 0,
+      "y": 3,
+      "link": "a"
+     },
+     {
+      "id": "lv_b1_31",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 3
+     },
+     {
+      "id": "lv_b1_32",
+      "defId": "def:channel",
+      "x": 2,
+      "y": 3
+     },
+     {
+      "id": "lv_b1_33",
+      "defId": "def:channel",
+      "x": 4,
+      "y": 3
+     },
+     {
+      "id": "lv_b1_34",
+      "defId": "def:channel",
+      "x": 5,
+      "y": 3
+     },
+     {
+      "id": "lv_b1_35",
+      "defId": "def:channel",
+      "x": 6,
+      "y": 3
+     },
+     {
+      "id": "lv_b1_36",
+      "defId": "def:plug",
+      "x": 3,
+      "y": 3
+     },
+     {
+      "id": "lv_b1_37",
+      "defId": "def:fragment",
+      "x": 0,
+      "y": 5
+     },
+     {
+      "id": "lv_b1_38",
+      "defId": "def:nero",
+      "x": 5,
+      "y": 5
+     },
+     {
+      "id": "lv_b1_39",
+      "defId": "def:momo",
+      "x": 4,
+      "y": 5
+     }
+    ],
+    "startInk": 25,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 2,
+    "hintWho": "momo",
+    "hint": "Kebun tanpa sumur tinta: tintamu cuma cukup sekali. Jangan meleset!",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "valve",
+      "label": "Alirkan tinta ke katup"
+     },
+     {
+      "type": "dust",
+      "goal": 1,
+      "label": "Sapu sumbatan tinta tua"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_b2",
+   "name": "Jam Pasir",
+   "group": "garden",
+   "owner": "ai",
+   "area": "jejak_ungu",
+   "label": "1-B2",
+   "payload": {
+    "cols": 13,
+    "rows": 3,
+    "instances": [
+     {
+      "id": "lv_b2_1",
+      "defId": "def:stone",
+      "x": 11,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_2",
+      "defId": "def:stone",
+      "x": 12,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_3",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_4",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_5",
+      "defId": "def:memory",
+      "x": 2,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_6",
+      "defId": "def:memory",
+      "x": 3,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_7",
+      "defId": "def:stone",
+      "x": 4,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_8",
+      "defId": "def:fade",
+      "x": 5,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_9",
+      "defId": "def:fade",
+      "x": 6,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_10",
+      "defId": "def:fade",
+      "x": 7,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_11",
+      "defId": "def:stone",
+      "x": 8,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_12",
+      "defId": "def:memory",
+      "x": 9,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_13",
+      "defId": "def:memory",
+      "x": 10,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_14",
+      "defId": "def:stone",
+      "x": 11,
+      "y": 1,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_15",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_16",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b2_17",
+      "defId": "def:portal",
+      "x": 12,
+      "y": 0
+     },
+     {
+      "id": "lv_b2_18",
+      "defId": "def:fragment",
+      "x": 8,
+      "y": 1
+     },
+     {
+      "id": "lv_b2_19",
+      "defId": "def:nero",
+      "x": 0,
+      "y": 2
+     },
+     {
+      "id": "lv_b2_20",
+      "defId": "def:momo",
+      "x": 1,
+      "y": 2
+     }
+    ],
+    "startInk": 100,
+    "dustGoal": 0,
+    "boss": false,
+    "memoryCycle": 3.5,
+    "par": 0,
+    "hintWho": "tuan_gir",
+    "hint": "Jam pasir taman berdetak cepat: Kenangan dan Sekarang berganti tiap 3,5 detik. Hitung langkahmu!",
+    "objectives": [
+     {
+      "type": "nofall",
+      "label": "Jangan jatuh sekali pun"
+     },
+     {
+      "type": "par",
+      "goal": 0,
+      "label": "Tanpa memakai skill"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lv_b3",
+   "name": "Kanvas Kecil",
+   "group": "garden",
+   "owner": "ai",
+   "area": "jejak_ungu",
+   "label": "1-B3",
+   "payload": {
+    "cols": 4,
+    "rows": 4,
+    "instances": [
+     {
+      "id": "lv_b3_1",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_2",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 0,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_3",
+      "defId": "def:lift",
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "link": "a"
+     },
+     {
+      "id": "lv_b3_4",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_5",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_6",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_7",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 2,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_8",
+      "defId": "def:stone",
+      "x": 0,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_9",
+      "defId": "def:stone",
+      "x": 1,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_10",
+      "defId": "def:stone",
+      "x": 2,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_11",
+      "defId": "def:stone",
+      "x": 3,
+      "y": 3,
+      "z": 0
+     },
+     {
+      "id": "lv_b3_12",
+      "defId": "def:portal",
+      "x": 3,
+      "y": 0
+     },
+     {
+      "id": "lv_b3_13",
+      "defId": "def:valve",
+      "x": 0,
+      "y": 2,
+      "link": "a"
+     },
+     {
+      "id": "lv_b3_14",
+      "defId": "def:channel",
+      "x": 1,
+      "y": 2
+     },
+     {
+      "id": "lv_b3_15",
+      "defId": "def:channel",
+      "x": 3,
+      "y": 2
+     },
+     {
+      "id": "lv_b3_16",
+      "defId": "def:smudge",
+      "x": 2,
+      "y": 2
+     },
+     {
+      "id": "lv_b3_17",
+      "defId": "def:fragment",
+      "x": 2,
+      "y": 0
+     },
+     {
+      "id": "lv_b3_18",
+      "defId": "def:nero",
+      "x": 2,
+      "y": 3
+     },
+     {
+      "id": "lv_b3_19",
+      "defId": "def:momo",
+      "x": 1,
+      "y": 3
+     }
+    ],
+    "startInk": 20,
+    "dustGoal": 0,
+    "boss": false,
+    "par": 2,
+    "hintWho": "tuan_gir",
+    "hint": "Kanvas kecil, aturan ketat: dua skill saja untuk Mahkota. Noda dulu, baru tinta.",
+    "objectives": [
+     {
+      "type": "flag",
+      "key": "valve",
+      "label": "Alirkan tinta ke katup"
+     },
+     {
+      "type": "dust",
+      "goal": 2,
+      "label": "Kumpulkan Memory Dust 2"
+     },
+     {
+      "type": "together",
+      "label": "Masuk portal bersama"
+     }
+    ]
+   }
+  }
+ ]
+}

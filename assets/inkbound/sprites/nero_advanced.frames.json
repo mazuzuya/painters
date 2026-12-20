@@ -1,0 +1,407 @@
+{
+  "image": "assets/inkbound/sprites/nero_advanced.webp",
+  "grid": {
+    "cols": 5,
+    "rows": 2,
+    "frameWidth": 288,
+    "frameHeight": 288
+  },
+  "frames": [
+    {
+      "name": "overdraw_1",
+      "source": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 48,
+        "y": 28,
+        "w": 192,
+        "h": 241
+      },
+      "anchor": {
+        "x": 144,
+        "y": 268
+      }
+    },
+    {
+      "name": "overdraw_2",
+      "source": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 335,
+        "y": 89,
+        "w": 194,
+        "h": 180
+      },
+      "anchor": {
+        "x": 432,
+        "y": 268
+      }
+    },
+    {
+      "name": "overdraw_3",
+      "source": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 625,
+        "y": 39,
+        "w": 189,
+        "h": 230
+      },
+      "anchor": {
+        "x": 720,
+        "y": 268
+      }
+    },
+    {
+      "name": "overdraw_4",
+      "source": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 887,
+        "y": 59,
+        "w": 242,
+        "h": 210
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 268
+      }
+    },
+    {
+      "name": "overdraw_5",
+      "source": {
+        "x": 1152,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 1204,
+        "y": 38,
+        "w": 184,
+        "h": 231
+      },
+      "anchor": {
+        "x": 1296,
+        "y": 268
+      }
+    },
+    {
+      "name": "signature_stroke_1",
+      "source": {
+        "x": 0,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 60,
+        "y": 321,
+        "w": 167,
+        "h": 236
+      },
+      "anchor": {
+        "x": 144,
+        "y": 556
+      }
+    },
+    {
+      "name": "signature_stroke_2",
+      "source": {
+        "x": 288,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 336,
+        "y": 305,
+        "w": 191,
+        "h": 252
+      },
+      "anchor": {
+        "x": 432,
+        "y": 556
+      }
+    },
+    {
+      "name": "signature_stroke_3",
+      "source": {
+        "x": 576,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 616,
+        "y": 331,
+        "w": 208,
+        "h": 226
+      },
+      "anchor": {
+        "x": 720,
+        "y": 556
+      }
+    },
+    {
+      "name": "signature_stroke_4",
+      "source": {
+        "x": 864,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 901,
+        "y": 349,
+        "w": 214,
+        "h": 208
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 556
+      }
+    },
+    {
+      "name": "signature_stroke_5",
+      "source": {
+        "x": 1152,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 1198,
+        "y": 314,
+        "w": 195,
+        "h": 243
+      },
+      "anchor": {
+        "x": 1296,
+        "y": 556
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "overdraw",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "overdraw_1",
+          "source": {
+            "x": 0,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 48,
+            "y": 28,
+            "w": 192,
+            "h": 241
+          },
+          "anchor": {
+            "x": 144,
+            "y": 268
+          }
+        },
+        {
+          "name": "overdraw_2",
+          "source": {
+            "x": 288,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 335,
+            "y": 89,
+            "w": 194,
+            "h": 180
+          },
+          "anchor": {
+            "x": 432,
+            "y": 268
+          }
+        },
+        {
+          "name": "overdraw_3",
+          "source": {
+            "x": 576,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 625,
+            "y": 39,
+            "w": 189,
+            "h": 230
+          },
+          "anchor": {
+            "x": 720,
+            "y": 268
+          }
+        },
+        {
+          "name": "overdraw_4",
+          "source": {
+            "x": 864,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 887,
+            "y": 59,
+            "w": 242,
+            "h": 210
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 268
+          }
+        },
+        {
+          "name": "overdraw_5",
+          "source": {
+            "x": 1152,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 1204,
+            "y": 38,
+            "w": 184,
+            "h": 231
+          },
+          "anchor": {
+            "x": 1296,
+            "y": 268
+          }
+        }
+      ]
+    },
+    {
+      "name": "signature_stroke",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "signature_stroke_1",
+          "source": {
+            "x": 0,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 60,
+            "y": 321,
+            "w": 167,
+            "h": 236
+          },
+          "anchor": {
+            "x": 144,
+            "y": 556
+          }
+        },
+        {
+          "name": "signature_stroke_2",
+          "source": {
+            "x": 288,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 336,
+            "y": 305,
+            "w": 191,
+            "h": 252
+          },
+          "anchor": {
+            "x": 432,
+            "y": 556
+          }
+        },
+        {
+          "name": "signature_stroke_3",
+          "source": {
+            "x": 576,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 616,
+            "y": 331,
+            "w": 208,
+            "h": 226
+          },
+          "anchor": {
+            "x": 720,
+            "y": 556
+          }
+        },
+        {
+          "name": "signature_stroke_4",
+          "source": {
+            "x": 864,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 901,
+            "y": 349,
+            "w": 214,
+            "h": 208
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 556
+          }
+        },
+        {
+          "name": "signature_stroke_5",
+          "source": {
+            "x": 1152,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 1198,
+            "y": 314,
+            "w": 195,
+            "h": 243
+          },
+          "anchor": {
+            "x": 1296,
+            "y": 556
+          }
+        }
+      ]
+    }
+  ]
+}

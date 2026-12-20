@@ -1,0 +1,1033 @@
+{
+  "MOMO_AIR_BACK": {
+    "src": "/generated-assets/momo_air_back-transparent.webp",
+    "kind": "image",
+    "label": "MOMO rear jump, fall and landing"
+  },
+  "NERO_AIR_BACK": {
+    "src": "/generated-assets/nero_air_back-transparent.webp",
+    "kind": "image",
+    "label": "NERO rear jump, fall and landing"
+  },
+  "STONE_SIDE_TEX": {
+    "src": "/generated-assets/stone_side_tex.webp",
+    "kind": "image",
+    "label": "Stone tile side",
+    "recipe": {
+      "prompt": "Use case: the vertical side wall of a stone block, mapped by code onto the two visible side faces of isometric tiles; repeats horizontally.\nSubject: straight front view of a pale beige-grey stone wall made of two rows of large cut stone blocks, the upper row with a carved greek-key meander band, small moss tufts hanging along the top edge, slightly darker than the floor.\nStyle: cel-shaded painted game texture like the reference, soft and clean, beige-grey #a89a84 with darker mortar lines.\nUsage contract: front-on view, no perspective, flat even lighting, no vignette, repeats horizontally.\nAvoid: text, sky, objects, perspective.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "texture",
+        "size": "1152x576",
+        "removeBackground": false,
+        "assetId": "6b2383b8121f2d7cec16af51"
+      }
+    }
+  },
+  "STONE_TOP_TEX": {
+    "src": "/generated-assets/stone_top_tex.webp",
+    "kind": "image",
+    "label": "Stone tile top",
+    "recipe": {
+      "prompt": "Use case: the top face of ONE square floor slab, mapped by code onto an isometric diamond tile.\nSubject: straight top-down view of a single square pale beige-grey stone slab filling the whole canvas edge to edge, with a carved greek-key meander band running around its border and a plain smooth centre, a few hairline cracks, a tiny touch of moss in one corner.\nStyle: cel-shaded painted game texture like the reference, soft and clean, light warm beige #cbb498 to pale grey.\nUsage contract: viewed straight from above with no perspective, flat even lighting, no cast shadows, no vignette; the slab edge is the canvas edge.\nAvoid: text, objects, multiple slabs, perspective.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "texture",
+        "size": "1024x1024",
+        "removeBackground": false,
+        "assetId": "6b2383b3f2cb59f0183f4518"
+      }
+    }
+  },
+  "MEMORY_TOP_TEX": {
+    "src": "/generated-assets/memory_top_tex.webp",
+    "kind": "image",
+    "label": "Memory tile top",
+    "recipe": {
+      "prompt": "Use case: the top face of ONE square floor slab from the Memory layer, mapped by code onto an isometric diamond tile and drawn semi-transparent.\nSubject: straight top-down view of a square stone slab drawn only as a loose grey graphite pencil sketch on cream textured sketch paper, filling the whole canvas edge to edge: hatched shading, a sketched greek-key meander border, construction lines, a few smudges.\nStyle: hand-drawn pencil sketch, light cream paper #f3ead8 and graphite grey lines, airy.\nUsage contract: viewed straight from above with no perspective, flat even lighting, the slab edge is the canvas edge.\nAvoid: colour, text, objects, perspective.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "texture",
+        "size": "1024x1024",
+        "removeBackground": false,
+        "assetId": "6b2383bc10503e47690e6540"
+      }
+    }
+  },
+  "SKY_BACKDROP": {
+    "src": "/generated-assets/sky_backdrop.webp",
+    "kind": "image",
+    "label": "Clockwork Garden sky",
+    "recipe": {
+      "prompt": "Use case: portrait backdrop behind a floating isometric puzzle board, fills a phone screen.\nSubject: soft pale sky-blue sky with a sea of fluffy clouds in the lower third, far away floating stone ruins on small islands with arches and broken towers and a couple of distant brass gears near the left and right edges, a tiny waterfall falling from one island.\nComposition: the middle 60% of the picture (centre) stays calm open sky and soft clouds, completely empty of ruins, so the board can sit there; ruins only at the far edges and faint in the distance.\nStyle: cel-shaded painted game backdrop like the reference, soft atmospheric, light and airy blues and beiges.\nAvoid: text, characters, UI, foreground stone tiles, ink.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "1184x2560",
+        "removeBackground": false,
+        "assetId": "6b2383c14ca450f7a23e34c0"
+      }
+    }
+  },
+  "UI_ICONS": {
+    "src": "/generated-assets/ui_icons-transparent.webp",
+    "kind": "image",
+    "label": "Skill icons and portraits",
+    "recipe": {
+      "prompt": "Use case: icons drawn inside round dark-navy skill buttons and HUD badges, 28-60 px on a phone; each icon alone, no button background.\nSubject:\nportrait-nero = head-and-shoulders bust of NERO, the indigo ink-drop creature with liquid ink hair curl and glowing violet star eyes, purple scarf, facing viewer;\nportrait-momo = head-and-shoulders bust of MOMO, the white fluffy lamb archivist with black beret and brass goggles, pink blush, facing viewer;\nink-thread = a glowing violet ink ribbon splash curling like a comet;\nink-pulse = violet sound-wave arcs radiating from a dot;\nink-lock = a crisp icy-violet snowflake crystal;\njump = a cyan coiled spring with upward motion lines;\nswap = two curved cyan-white arrows chasing each other in a circle;\nclean-sweep = the crystal wheel eraser swooshing with cyan and pink sparkles;\necho-reveal = a cyan eye with concentric sonar rings;\nrecycle-dust = a pink dust vial pouring sparkles into a small brass gear;\nrewind-echo = a violet counter-clockwise spiral arrow with a ghostly afterimage;\nstar = a shiny golden five-point star;\nstar-empty = the same star shape, flat dull grey-blue with an outline;\ndust = a small cluster of pink and cyan sparkle motes;\nink-vial = a glass potion vial of glowing violet ink with a cork;\nfragment-icon = a torn sketch paper page with a pencil drawing.\nStyle: bold cel-shaded game icons with clean dark outlines, bright violet #8A3FFC, cyan #38BDF8, pink #F472B6, gold #EAB308, readable at small size, matching the reference's button icons.\nAvoid: text, button circles, frames behind icons.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "portrait-nero",
+          "portrait-momo",
+          "ink-thread",
+          "ink-pulse",
+          "ink-lock",
+          "jump",
+          "swap",
+          "clean-sweep",
+          "echo-reveal",
+          "recycle-dust",
+          "rewind-echo",
+          "star",
+          "star-empty",
+          "dust",
+          "ink-vial",
+          "fragment-icon"
+        ],
+        "removeBackground": true,
+        "assetId": "6b238418f81b46056058a002"
+      }
+    }
+  },
+  "PROPS_ATLAS": {
+    "src": "/generated-assets/props_atlas-transparent.webp",
+    "kind": "image",
+    "label": "Clockwork Garden props",
+    "recipe": {
+      "prompt": "Use case: object atlas of board pieces that sit on one isometric stone tile each, about 50-90 px on a phone.\nSubject (each a single object standing on nothing, seen from the same three-quarter isometric camera at 45 degrees, centred, base at the bottom of the cell):\nink-well = a small round stone well with a brass rim, filled to the brim with glowing violet ink (#8A3FFC) and a bubble;\nink-well-dry = the same stone well with brass rim but empty and dusty grey inside, a crack;\nvalve = a brass valve wheel on a short brass pipe stand with rivets, like the reference;\ngear = a large bronze-brass cog lying flat with a round hub hole, seen from above at 45 degrees;\nportal = a small pale stone arch with gold glyphs and a swirling violet vortex inside;\nportal-closed = the same pale stone arch with a dull grey sketchy blank paper surface inside;\nplate = a flat square brass pressure plate with an engraved star, lying flat;\npump = an ancient brass machine with a pink glass dust chamber and a small funnel on top;\nseal = a round flat stone medallion lying on the ground with a violet ink rune carved in it;\ngate = a short brass portcullis fence of vertical bars;\nfragment = a floating torn sketch-paper page glowing softly with a pencil drawing on it;\nold-ink = a flat crust of old hardened dark grey-violet crystallised ink lying on the ground, cracked.\nStyle: cel-shaded game art with clean dark brown outlines, soft two-tone shading, pale stone and warm brass #EAB308, matching the reference.\nAvoid: text, tile floors under objects, shadows larger than the object, characters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "ink-well",
+          "ink-well-dry",
+          "valve",
+          "gear",
+          "portal",
+          "portal-closed",
+          "plate",
+          "pump",
+          "seal",
+          "gate",
+          "fragment",
+          "old-ink"
+        ],
+        "removeBackground": true,
+        "assetId": "6b2385074ca450f7a23e3b77"
+      }
+    }
+  },
+  "NERO_SHEET": {
+    "src": "/generated-assets/nero_sheet-transparent.webp",
+    "kind": "image",
+    "label": "NERO animations",
+    "recipe": {
+      "prompt": "Use case: animated character sheet for a cozy isometric puzzle game; shown about 60 px tall on a phone.\nSubject: NERO (the dark indigo creature in the reference): a small chibi living ink-drop creature, glossy deep indigo body (#1A152E) with tiny violet galaxy sparkles, big round head topped by a liquid ink hair curl that bounces, two glowing violet four-point-star eyes, purple scarf, brown leather belt with a pouch, a brass-and-glass ink-tank backpack full of glowing violet ink (#8A3FFC) with a small brass gear, holding an oversized brass fountain-pen nozzle.\nView: three-quarter top-down isometric camera (about 35 degrees above), full body, body turned toward the camera and facing down-right.\nStyle: cel-shaded chibi game art, clean dark indigo outline, soft two-tone shading, bright readable silhouette, matching the reference's rendering.\nAvoid: text, big baked ground shadow blobs, extra characters, cropping the hair curl or pen.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "slow breath: body squashes down slightly (frames 1-5) and stretches back up (6-10); ink hair curl sways and drips; eyes blink on frames 7-8; ink sloshes in the backpack tank",
+            "fps": 8
+          },
+          {
+            "name": "walk",
+            "frames": 10,
+            "action": "bouncy chibi walk, two steps of five frames each: contact, down, passing, up, push-off, first left foot then right foot; hair curl bobs, backpack bounces",
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6ab37ff54c0ea21ea65d4031/assets/transient/af_1797490119092_fz5bxud.png"
+        },
+        "assetId": "6b2385ec121f2d7cec16bb2a"
+      }
+    }
+  },
+  "NERO_AIR": {
+    "src": "/generated-assets/nero_air-transparent.webp",
+    "kind": "image",
+    "label": "NERO jump and fall",
+    "recipe": {
+      "prompt": "NERO the indigo ink-drop creature with brass ink-tank backpack and brass pen nozzle, same view (three-quarter top-down, facing down-right), cel-shaded chibi style.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "crouch squash (2), launch stretching upward (2), rising with legs tucked (3), apex with arms out and hair curl flying (3)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "falling downward: arms flailing up, hair curl streaming upward, legs dangling, small wobble that loops",
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "NERO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238652f2cb59f0183f5367"
+      }
+    }
+  },
+  "FX_DUST": {
+    "src": "/generated-assets/fx_dust-transparent.webp",
+    "kind": "image",
+    "label": "Memory dust and recycle stream",
+    "recipe": {
+      "prompt": "Use case: gameplay effects for a cozy isometric puzzle game, about 50-90 px on a phone.\nStyle: cel-shaded game effects with crisp navy outlines and solid shapes (no soft blurry glows), crystal cyan #38BDF8 and dust pink #F472B6 sparkles and tiny stars, matching the reference.\nAvoid: text, backgrounds, characters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "memory_dust",
+            "frames": 10,
+            "action": "motes swirl gently in a small circle and twinkle, loops seamlessly",
+            "fps": 10,
+            "subject": "a small cluster of sparkling pink and cyan memory dust motes and tiny stars"
+          },
+          {
+            "name": "recycle_stream",
+            "frames": 10,
+            "action": "dust gathers at left (2), spirals forward into a tight swirl (5), bursts into sparkles (3)",
+            "loop": false,
+            "fps": 16,
+            "subject": "a spiralling stream of sparkling pink and cyan memory dust"
+          }
+        ],
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b238678f2cb59f0183f5426"
+      }
+    }
+  },
+  "NERO_SKILLS": {
+    "src": "/generated-assets/nero_skills-transparent.webp",
+    "kind": "image",
+    "label": "NERO Ink Pulse and Ink Lock",
+    "recipe": {
+      "prompt": "NERO the indigo ink-drop creature with brass ink-tank backpack and brass pen nozzle, same view (three-quarter top-down, facing down-right), cel-shaded chibi style, glowing violet ink #8A3FFC.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "ink_pulse",
+            "frames": 10,
+            "action": "crouch gathering glowing violet ink around the pen (3), slam the pen nozzle down onto the ground (2), a ring of violet ink bursts around the feet (3), stand back up (2)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "ink_lock",
+            "frames": 10,
+            "action": "hold the pen up with both hands (2), tap it like a wand while violet crystal shards and a tiny lock-shaped glint swirl around (5), confident nod back to rest (3)",
+            "loop": false,
+            "fps": 14
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "NERO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238659f81b46056058ad09"
+      }
+    }
+  },
+  "NERO_MISC_C": {
+    "src": "/generated-assets/nero_misc_c-transparent.webp",
+    "kind": "image",
+    "label": "NERO victory and wait",
+    "recipe": {
+      "prompt": "NERO the indigo ink-drop creature with brass ink-tank backpack and brass pen nozzle, same view (three-quarter top-down, facing down-right), cel-shaded chibi style, glowing violet ink #8A3FFC.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "victory",
+            "frames": 10,
+            "action": "jumps for joy with the pen raised high, ink hair curl twirls, little violet sparkles, lands and repeats, loops",
+            "fps": 10
+          },
+          {
+            "name": "wait",
+            "frames": 10,
+            "action": "sits down on the ground hugging the pen, sleepy half-closed eyes, gently swaying side to side, loops",
+            "fps": 6
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "NERO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238667f2cb59f0183f53d4"
+      }
+    }
+  },
+  "FX_INK": {
+    "src": "/generated-assets/fx_ink-transparent.webp",
+    "kind": "image",
+    "label": "Ink splash and ripple",
+    "recipe": {
+      "prompt": "Use case: gameplay effects for a cozy isometric puzzle game, over pale stone tiles, about 60 px on a phone.\nStyle: cel-shaded game effects with crisp dark-violet outlines and solid shapes (no soft blurry glows), glowing violet ink #8A3FFC with lavender highlights, matching the reference.\nAvoid: text, backgrounds, characters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "ink_splash",
+            "frames": 10,
+            "action": "small blob hits (2), crown splash rises (3), droplets fly outward (3), droplets shrink to nothing (2)",
+            "loop": false,
+            "fps": 20,
+            "subject": "a burst of glossy violet ink droplets"
+          },
+          {
+            "name": "ink_flow",
+            "frames": 10,
+            "action": "gentle ripples and glossy highlights travel across the puddle surface, loops seamlessly",
+            "fps": 12,
+            "subject": "a small flat puddle of glowing violet ink lying on the ground seen at 45 degrees"
+          }
+        ],
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b23866bf2cb59f0183f53e8"
+      }
+    }
+  },
+  "FX_PORTAL": {
+    "src": "/generated-assets/fx_portal-transparent.webp",
+    "kind": "image",
+    "label": "Rewind echo and portal swirl",
+    "recipe": {
+      "prompt": "Use case: gameplay effects for a cozy isometric puzzle game, about 60-90 px on a phone.\nStyle: cel-shaded game effects with crisp dark-violet outlines and solid shapes (no soft blurry glows), glowing violet #8A3FFC with lavender, matching the reference.\nAvoid: text, backgrounds, characters, stone frames.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "rewind_echo",
+            "frames": 10,
+            "action": "faint swirl appears (2), spins counter-clockwise growing brighter (5), collapses inward to a point (3)",
+            "loop": false,
+            "fps": 14,
+            "subject": "a ghostly translucent violet ink afterimage swirl with clock-hand arrow strokes"
+          },
+          {
+            "name": "portal_swirl",
+            "frames": 10,
+            "action": "spiral bands rotate inward continuously, stars drift to the centre, loops seamlessly",
+            "fps": 10,
+            "subject": "a tall oval violet swirling vortex with lavender spiral bands and tiny stars, no frame around it"
+          }
+        ],
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b23867cf2cb59f0183f5443"
+      }
+    }
+  },
+  "FX_SWEEP": {
+    "src": "/generated-assets/fx_sweep-transparent.webp",
+    "kind": "image",
+    "label": "Sweep trail and echo ring",
+    "recipe": {
+      "prompt": "Use case: gameplay effects for a cozy isometric puzzle game, over pale stone tiles, about 60-120 px on a phone.\nStyle: cel-shaded game effects with crisp navy outlines and solid shapes (no soft blurry glows), crystal cyan #38BDF8 and dust pink #F472B6 sparkles, matching the reference. Ground rings are flat ellipses lying on the ground seen from a 45-degree isometric camera.\nAvoid: text, backgrounds, characters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "sweep_trail",
+            "frames": 10,
+            "action": "arc swoosh appears at left (2), sweeps across to the right (4), sparkles linger and twinkle out (4)",
+            "loop": false,
+            "fps": 18,
+            "subject": "a swoosh arc of cyan and pink stardust sparkles"
+          },
+          {
+            "name": "echo_ring",
+            "frames": 10,
+            "action": "small bright ring (2), expands outward with sketchy strokes trailing (5), fades to faint lines (3)",
+            "loop": false,
+            "fps": 16,
+            "subject": "a cyan sonar ring made of sketchy pencil-line strokes lying flat on the ground"
+          }
+        ],
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b2386744ca450f7a23e43b6"
+      }
+    }
+  },
+  "NERO_BACK": {
+    "src": "/generated-assets/nero_back-transparent.webp",
+    "kind": "image",
+    "label": "NERO back view",
+    "recipe": {
+      "prompt": "NERO the indigo ink-drop creature, now seen FROM BEHIND: turned away from the camera, walking away up-right, his brass-and-glass ink-tank backpack fully visible on his back, back of the head with the liquid ink hair curl, no face visible. Three-quarter top-down camera, cel-shaded chibi style.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle_back",
+            "frames": 10,
+            "action": "back view: slow breath, body squashes and stretches, hair curl sways, ink sloshes in the backpack, loops",
+            "fps": 8
+          },
+          {
+            "name": "walk_back",
+            "frames": 10,
+            "action": "back view walking away: two steps of five frames each (contact, down, passing, up, push-off), backpack bounces, hair curl bobs",
+            "fps": 12
+          }
+        ],
+        "facing": "up",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "NERO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b23879491dd881dd89501ce"
+      }
+    }
+  },
+  "FX_LOCK": {
+    "src": "/generated-assets/fx_lock-transparent.webp",
+    "kind": "image",
+    "label": "Lock crystal and pulse wave",
+    "recipe": {
+      "prompt": "Use case: gameplay effects for a cozy isometric puzzle game, over pale stone tiles, about 60-100 px on a phone.\nStyle: cel-shaded game effects with crisp dark-violet outlines and solid shapes (no soft blurry glows), glowing violet ink #8A3FFC with lavender highlights, matching the reference. Ground rings are flat ellipses lying on the ground seen from a 45-degree isometric camera.\nAvoid: text, backgrounds, characters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "lock_crystal",
+            "frames": 10,
+            "action": "liquid ink wobbles (2), crystal facets spread across it (4), a bright sparkle glint pops (2), settles as solid faceted violet glass (2)",
+            "loop": false,
+            "fps": 16,
+            "subject": "violet ink hardening into glassy crystal"
+          },
+          {
+            "name": "pulse_wave",
+            "frames": 10,
+            "action": "small ring appears (2), expands outward with ink droplets thrown up (5), thins and fades away (3)",
+            "loop": false,
+            "fps": 18,
+            "subject": "a flat violet ink shockwave ring on the ground"
+          }
+        ],
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b238797f81b46056058b504"
+      }
+    }
+  },
+  "BLANK_SHEET": {
+    "src": "/generated-assets/blank_sheet-v2-transparent.webp",
+    "kind": "image",
+    "label": "The Blank animations",
+    "recipe": {
+      "prompt": "Use case: animated mini-boss for a cozy isometric puzzle game; floats above the board, shown about 120 px tall on a phone.\nSubject: The Blank (Si Kosong): a floating ghostly figure made of torn white and off-white paper scraps and unfinished grey pencil lines, a hollow paper-mask face with two empty dark eye holes and no mouth, two long ragged paper arms, its lower body trailing off into loose scribbles and blank torn edges. Not evil, just tired and empty.\nView: three-quarter top-down camera, facing the viewer.\nStyle: cel-shaded chibi game art with clean dark grey outlines, soft shading, paper texture hints, pale greys with a faint cold blue tint, matching the reference's rendering.\nAvoid: text, blood, sharp teeth, colourful parts.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "hover",
+            "frames": 10,
+            "action": "floats up and down slowly, paper scraps flutter around it, scribble tail sways, loops seamlessly",
+            "fps": 8
+          },
+          {
+            "name": "telegraph",
+            "frames": 10,
+            "action": "paper shreds pull inward (3), pencil lines gather into one huge raised paper arm (4), holds the arm high trembling (3)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "down",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6ab37ff54c0ea21ea65d4031/assets/transient/af_1797490572712_qw8arpd.png"
+        },
+        "assetId": "6b23881f10503e47690e7e30"
+      }
+    }
+  },
+  "MOMO_SHEET": {
+    "src": "/generated-assets/momo_sheet-transparent.webp",
+    "kind": "image",
+    "label": "MOMO animations",
+    "recipe": {
+      "prompt": "Use case: animated character sheet for a cozy isometric puzzle game; shown about 60 px tall on a phone.\nSubject: MOMO (the white lamb character in the reference): a chibi fluffy white lamb-like archivist (ivory wool #F8F9FA), floppy fluffy ears, small black eyes with pink blush, black artist beret with brass goggles on it, short black cape with a gold star clasp, white tunic with a black belt, black gloves and boots, a pink Memory Dust glass vial at the hip, carrying a long brass-handled eraser tool tipped with a faceted crystal wheel in cyan (#38BDF8) and pink.\nView: three-quarter top-down isometric camera (about 35 degrees above), full body, body turned toward the camera and facing down-right.\nStyle: cel-shaded chibi game art, clean dark navy outline, soft two-tone shading, bright readable silhouette, matching the reference's rendering.\nAvoid: text, big baked shadow blobs, extra characters, cropping the ears or the eraser.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "slow breath through the fluffy body (frames 1-5 down, 6-10 up); cape ruffles, ears flop softly, blink on frames 7-8, the pink vial twinkles",
+            "fps": 8
+          },
+          {
+            "name": "walk",
+            "frames": 10,
+            "action": "soft trotting chibi walk, two steps of five frames each: contact, down, passing, up, push-off, left foot then right foot; cape and ears bounce, eraser held on the shoulder",
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6ab37ff54c0ea21ea65d4031/assets/transient/af_1797490567779_qd6capi.png"
+        },
+        "assetId": "6b23881b121f2d7cec16c824"
+      }
+    }
+  },
+  "NERO_THREAD": {
+    "src": "/generated-assets/nero_thread-transparent.webp",
+    "kind": "image",
+    "label": "NERO land and Ink Thread",
+    "recipe": {
+      "prompt": "NERO the indigo ink-drop creature with brass ink-tank backpack and brass pen nozzle, same view (three-quarter top-down, facing down-right), cel-shaded chibi style, glowing violet ink #8A3FFC.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "land",
+            "frames": 10,
+            "action": "touchdown (1), deep squash with a little ink splash at the feet (3), bounce up stretch (2), settle back to standing (4)",
+            "loop": false,
+            "fps": 15
+          },
+          {
+            "name": "ink_thread",
+            "frames": 10,
+            "action": "raise the brass pen nozzle and lean back (2), thrust the nozzle forward spraying a glowing violet ink ribbon forward-right (3), ribbon whips and splashes (3), recoil and lower the nozzle back to rest (2)",
+            "loop": false,
+            "fps": 14
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "NERO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b2387904ca450f7a23e4a79"
+      }
+    }
+  },
+  "NERO_MISC_A": {
+    "src": "/generated-assets/nero_misc_a-v2-transparent.webp",
+    "kind": "image",
+    "label": "NERO refill and void fall",
+    "recipe": {
+      "prompt": "NERO the indigo ink-drop creature with brass ink-tank backpack and brass pen nozzle, same view (three-quarter top-down, facing down-right), cel-shaded chibi style, glowing violet ink #8A3FFC.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "refill",
+            "frames": 10,
+            "action": "stands holding the pen nozzle pointed down, violet bubbles rise up into the backpack tank which glows brighter, body bobbing happily, loops",
+            "fps": 10
+          },
+          {
+            "name": "void_fall",
+            "frames": 10,
+            "action": "surprised wobble on an edge (2), tips backward arms flailing (2), drops downward getting smaller (4), only a few ink drops left (2)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "NERO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238893f2cb59f0183f60cf"
+      }
+    }
+  },
+  "NERO_MISC_B": {
+    "src": "/generated-assets/nero_misc_b-transparent.webp",
+    "kind": "image",
+    "label": "NERO respawn and swap in",
+    "recipe": {
+      "prompt": "NERO the indigo ink-drop creature with brass ink-tank backpack and brass pen nozzle, same view (three-quarter top-down, facing down-right), cel-shaded chibi style, glowing violet ink #8A3FFC.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "respawn",
+            "frames": 10,
+            "action": "a violet-indigo ink droplet falls from above (3), splats on the ground (2), reforms upward into NERO (3), shakes off and stands (2)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "swap_in",
+            "frames": 10,
+            "action": "excited little hop (4), raises the pen high as the star eyes flash bright with tiny violet sparkles (4), lands back to rest (2)",
+            "loop": false,
+            "fps": 14
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "NERO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238896f81b46056058bafd"
+      }
+    }
+  },
+  "BLANK_ACT": {
+    "src": "/generated-assets/blank_act-transparent.webp",
+    "kind": "image",
+    "label": "The Blank erase and sealed",
+    "recipe": {
+      "prompt": "The Blank, the floating paper-scrap ghost with a hollow paper-mask face, same view and cel-shaded style; violet ink #8A3FFC for the sealing ribbons.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "erase",
+            "frames": 10,
+            "action": "swipes a huge paper arm down like an eraser (3), blank paper fragments burst outward (4), arm returns and scraps settle (3)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "sealed",
+            "frames": 10,
+            "action": "glowing violet ink ribbons wrap around it (3), it crumples inward (3), folds into a small paper crane (2), the crane fades into sparkles (2)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "down",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "BLANK_SHEET",
+          "frame": "hover_1"
+        },
+        "assetId": "6b2388a24ca450f7a23e511d"
+      }
+    }
+  },
+  "FX_REWARD": {
+    "src": "/generated-assets/fx_reward-transparent.webp",
+    "kind": "image",
+    "label": "Colour spread and star collect",
+    "recipe": {
+      "prompt": "Use case: reward effects for a cozy isometric puzzle game, about 60-120 px on a phone.\nStyle: cel-shaded game effects with crisp dark outlines and solid shapes (no soft blurry glows), violet #8A3FFC, cyan #38BDF8, pink #F472B6, gold #EAB308, matching the reference.\nAvoid: text, backgrounds, characters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "color_spread",
+            "frames": 10,
+            "action": "violet paint dot (1), blooms outward as a wavy splash (4), flecks of violet, cyan, pink and gold fly out (3), soft settle (2)",
+            "loop": false,
+            "fps": 14,
+            "subject": "a blooming splash of paint colour"
+          },
+          {
+            "name": "star_collect",
+            "frames": 10,
+            "action": "star pops in small (2), grows with a bounce (3), spins with a sparkle burst (3), shrinks away into sparkles (2)",
+            "loop": false,
+            "fps": 16,
+            "subject": "a shiny golden five-point star"
+          }
+        ],
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b23889ef81b46056058bb29"
+      }
+    }
+  },
+  "FX_MACHINE": {
+    "src": "/generated-assets/fx_machine-transparent.webp",
+    "kind": "image",
+    "label": "Gear spin and valve turn",
+    "recipe": {
+      "prompt": "Use case: animated machines for a cozy isometric puzzle game, standing on a tile, about 50-80 px on a phone.\nStyle: cel-shaded game art with crisp dark brown outlines, warm brass #EAB308 and bronze, glowing violet ink #8A3FFC, matching the reference's gear and valve. Seen from a 45-degree isometric camera.\nAvoid: text, backgrounds, floor tiles, characters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b237fce4ca450f7a23e2039/af_1797488701565_xi44xzo.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "gear_spin",
+            "frames": 10,
+            "action": "the cog turns steadily, small steam puffs pop at its edge, loops seamlessly",
+            "fps": 12,
+            "subject": "a large bronze-brass cog lying flat on the ground seen at 45 degrees, with little white steam puffs"
+          },
+          {
+            "name": "valve_turn",
+            "frames": 10,
+            "action": "the wheel turns a quarter (3), turns again (3), a burst of violet ink sprays from the pipe mouth (4)",
+            "loop": false,
+            "fps": 14,
+            "subject": "a brass valve wheel on a short brass pipe stand with rivets"
+          }
+        ],
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b23889a4ca450f7a23e50db"
+      }
+    }
+  },
+  "MOMO_AIR": {
+    "src": "/generated-assets/momo_air-transparent.webp",
+    "kind": "image",
+    "label": "MOMO jump and fall",
+    "recipe": {
+      "prompt": "MOMO the fluffy white lamb archivist with black beret, goggles, black cape and crystal wheel eraser, same view (three-quarter top-down, facing down-right), cel-shaded chibi style.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "crouch squash (2), launch stretching upward (2), rising with knees tucked and cape fluttering (3), apex with ears flying up (3)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "falling downward: one hand holding the beret, cape flapping upward, ears streaming up, legs dangling, small wobble that loops",
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "MOMO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238915121f2d7cec16ce2f"
+      }
+    }
+  },
+  "MOMO_SWEEP": {
+    "src": "/generated-assets/momo_sweep-transparent.webp",
+    "kind": "image",
+    "label": "MOMO land and Clean Sweep",
+    "recipe": {
+      "prompt": "MOMO the fluffy white lamb archivist with black beret, goggles, black cape and crystal wheel eraser, same view (three-quarter top-down, facing down-right), cel-shaded chibi style; cyan #38BDF8 and pink #F472B6 sparkle dust.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "land",
+            "frames": 10,
+            "action": "touchdown (1), fluffy squash with a puff of wool (3), bounce stretch (2), settle back to standing and straighten the beret (4)",
+            "loop": false,
+            "fps": 15
+          },
+          {
+            "name": "clean_sweep",
+            "frames": 10,
+            "action": "grip the crystal wheel eraser in both hands and pull back (2), sweep it forward-right across the ground in a wide arc leaving cyan and pink sparkle dust (4), wheel spins on the follow-through (2), recover to rest (2)",
+            "loop": false,
+            "fps": 14
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "MOMO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238919f2cb59f0183f65fc"
+      }
+    }
+  },
+  "MOMO_BACK": {
+    "src": "/generated-assets/momo_back-v2-transparent.webp",
+    "kind": "image",
+    "label": "MOMO back view",
+    "recipe": {
+      "prompt": "MOMO the fluffy white lamb archivist, now seen FROM BEHIND: turned away from the camera, walking away up-right, the black cape and back of the black beret fully visible, fluffy white ears and wool from behind, eraser over the shoulder, no face visible. Three-quarter top-down camera, cel-shaded chibi style.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle_back",
+            "frames": 10,
+            "action": "back view: slow breath, cape ruffles, ears flop softly, loops",
+            "fps": 8
+          },
+          {
+            "name": "walk_back",
+            "frames": 10,
+            "action": "back view walking away: two steps of five frames each (contact, down, passing, up, push-off), cape and ears bounce",
+            "fps": 12
+          }
+        ],
+        "facing": "up",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "MOMO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238923f81b46056058bf50"
+      }
+    }
+  },
+  "MOMO_REWIND": {
+    "src": "/generated-assets/momo_rewind-transparent.webp",
+    "kind": "image",
+    "label": "MOMO Rewind Echo and swap in",
+    "recipe": {
+      "prompt": "MOMO the fluffy white lamb archivist with black beret, goggles, black cape and crystal wheel eraser, same view (three-quarter top-down, facing down-right), cel-shaded chibi style; ghostly violet #8A3FFC afterimages.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "rewind_echo",
+            "frames": 10,
+            "action": "lift the eraser and spin the crystal wheel backwards (2), ghostly violet afterimage trails swirl counter-clockwise around MOMO (4), point the eraser forward (2), settle (2)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "swap_in",
+            "frames": 10,
+            "action": "perky little hop (4), tips the beret and waves the eraser with a tiny cyan sparkle (4), lands back to rest (2)",
+            "loop": false,
+            "fps": 14
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "MOMO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b2389204ca450f7a23e54a9"
+      }
+    }
+  },
+  "MOMO_MISC_B": {
+    "src": "/generated-assets/momo_misc_b-transparent.webp",
+    "kind": "image",
+    "label": "MOMO victory and wait",
+    "recipe": {
+      "prompt": "MOMO the fluffy white lamb archivist with black beret, goggles, black cape and crystal wheel eraser, same view (three-quarter top-down, facing down-right), cel-shaded chibi style.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "victory",
+            "frames": 10,
+            "action": "happy bounce with the eraser raised, beret tossed up and caught, cyan and pink sparkles, loops",
+            "fps": 10
+          },
+          {
+            "name": "wait",
+            "frames": 10,
+            "action": "sits on the ground reading a small archive book, ears drooping, turning a page slowly, loops",
+            "fps": 6
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "MOMO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b23892a4ca450f7a23e54ed"
+      }
+    }
+  },
+  "MOMO_SKILLS": {
+    "src": "/generated-assets/momo_skills-transparent.webp",
+    "kind": "image",
+    "label": "MOMO Echo Reveal and Recycle Dust",
+    "recipe": {
+      "prompt": "MOMO the fluffy white lamb archivist with black beret, goggles, black cape and crystal wheel eraser, same view (three-quarter top-down, facing down-right), cel-shaded chibi style; cyan #38BDF8 and pink #F472B6 sparkle dust.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "echo_reveal",
+            "frames": 10,
+            "action": "plant the eraser handle on the ground and close eyes (2), a cyan sonar ring pulses outward from the crystal wheel (5), open eyes as the beret lifts in the breeze (3)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "recycle_dust",
+            "frames": 10,
+            "action": "uncork the pink Memory Dust vial (3), pour a stream of sparkling pink and cyan dust forward-right (5), cork it and nod (2)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "MOMO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b23891c91dd881dd8950b2a"
+      }
+    }
+  },
+  "MOMO_MISC_A": {
+    "src": "/generated-assets/momo_misc_a-transparent.webp",
+    "kind": "image",
+    "label": "MOMO void fall and respawn",
+    "recipe": {
+      "prompt": "MOMO the fluffy white lamb archivist with black beret, goggles, black cape and crystal wheel eraser, same view (three-quarter top-down, facing down-right), cel-shaded chibi style.",
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "void_fall",
+            "frames": 10,
+            "action": "surprised wobble on an edge (2), tips backward holding the beret (2), drops downward getting smaller (4), only the beret left tumbling (2)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "respawn",
+            "frames": 10,
+            "action": "sketch paper pages swirl down from above (3), gather into a fluffy shape (3), pop into MOMO (2), shakes the wool and stands (2)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "from": {
+          "assetKey": "MOMO_SHEET",
+          "frame": "idle_1"
+        },
+        "assetId": "6b238927121f2d7cec16cee2"
+      }
+    }
+  }
+}

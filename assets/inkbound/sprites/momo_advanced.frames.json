@@ -1,0 +1,331 @@
+{
+  "image": "assets/inkbound/sprites/momo_advanced.webp",
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "frameWidth": 288,
+    "frameHeight": 288
+  },
+  "frames": [
+    {
+      "name": "anchor_1",
+      "source": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 37,
+        "y": 18,
+        "w": 214,
+        "h": 251
+      },
+      "anchor": {
+        "x": 144,
+        "y": 268
+      }
+    },
+    {
+      "name": "anchor_2",
+      "source": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 319,
+        "y": 32,
+        "w": 225,
+        "h": 237
+      },
+      "anchor": {
+        "x": 432,
+        "y": 268
+      }
+    },
+    {
+      "name": "anchor_3",
+      "source": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 608,
+        "y": 20,
+        "w": 224,
+        "h": 249
+      },
+      "anchor": {
+        "x": 720,
+        "y": 268
+      }
+    },
+    {
+      "name": "anchor_4",
+      "source": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 900,
+        "y": 37,
+        "w": 216,
+        "h": 232
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 268
+      }
+    },
+    {
+      "name": "palimpsest_peel_1",
+      "source": {
+        "x": 0,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 37,
+        "y": 305,
+        "w": 214,
+        "h": 252
+      },
+      "anchor": {
+        "x": 144,
+        "y": 556
+      }
+    },
+    {
+      "name": "palimpsest_peel_2",
+      "source": {
+        "x": 288,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 315,
+        "y": 316,
+        "w": 233,
+        "h": 241
+      },
+      "anchor": {
+        "x": 432,
+        "y": 556
+      }
+    },
+    {
+      "name": "palimpsest_peel_3",
+      "source": {
+        "x": 576,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 606,
+        "y": 319,
+        "w": 227,
+        "h": 238
+      },
+      "anchor": {
+        "x": 720,
+        "y": 556
+      }
+    },
+    {
+      "name": "palimpsest_peel_4",
+      "source": {
+        "x": 864,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 893,
+        "y": 320,
+        "w": 229,
+        "h": 237
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 556
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "anchor",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "anchor_1",
+          "source": {
+            "x": 0,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 37,
+            "y": 18,
+            "w": 214,
+            "h": 251
+          },
+          "anchor": {
+            "x": 144,
+            "y": 268
+          }
+        },
+        {
+          "name": "anchor_2",
+          "source": {
+            "x": 288,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 319,
+            "y": 32,
+            "w": 225,
+            "h": 237
+          },
+          "anchor": {
+            "x": 432,
+            "y": 268
+          }
+        },
+        {
+          "name": "anchor_3",
+          "source": {
+            "x": 576,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 608,
+            "y": 20,
+            "w": 224,
+            "h": 249
+          },
+          "anchor": {
+            "x": 720,
+            "y": 268
+          }
+        },
+        {
+          "name": "anchor_4",
+          "source": {
+            "x": 864,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 900,
+            "y": 37,
+            "w": 216,
+            "h": 232
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 268
+          }
+        }
+      ]
+    },
+    {
+      "name": "palimpsest_peel",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "palimpsest_peel_1",
+          "source": {
+            "x": 0,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 37,
+            "y": 305,
+            "w": 214,
+            "h": 252
+          },
+          "anchor": {
+            "x": 144,
+            "y": 556
+          }
+        },
+        {
+          "name": "palimpsest_peel_2",
+          "source": {
+            "x": 288,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 315,
+            "y": 316,
+            "w": 233,
+            "h": 241
+          },
+          "anchor": {
+            "x": 432,
+            "y": 556
+          }
+        },
+        {
+          "name": "palimpsest_peel_3",
+          "source": {
+            "x": 576,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 606,
+            "y": 319,
+            "w": 227,
+            "h": 238
+          },
+          "anchor": {
+            "x": 720,
+            "y": 556
+          }
+        },
+        {
+          "name": "palimpsest_peel_4",
+          "source": {
+            "x": 864,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 893,
+            "y": 320,
+            "w": 229,
+            "h": 237
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 556
+          }
+        }
+      ]
+    }
+  ]
+}

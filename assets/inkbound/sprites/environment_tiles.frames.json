@@ -1,0 +1,164 @@
+{
+  "image": "assets/inkbound/sprites/environment_tiles.webp",
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "frameWidth": 288,
+    "frameHeight": 288
+  },
+  "frames": [
+    {
+      "name": "clockwork_garden",
+      "source": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 19,
+        "y": 28,
+        "w": 249,
+        "h": 231
+      },
+      "anchor": {
+        "x": 144,
+        "y": 258
+      }
+    },
+    {
+      "name": "frozen_gallery",
+      "source": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 307,
+        "y": 29,
+        "w": 250,
+        "h": 229
+      },
+      "anchor": {
+        "x": 432,
+        "y": 257
+      }
+    },
+    {
+      "name": "candlewax_catacomb",
+      "source": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 596,
+        "y": 22,
+        "w": 248,
+        "h": 243
+      },
+      "anchor": {
+        "x": 720,
+        "y": 264
+      }
+    },
+    {
+      "name": "bouncing_bazaar",
+      "source": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 883,
+        "y": 29,
+        "w": 250,
+        "h": 229
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 257
+      }
+    },
+    {
+      "name": "overgrown_library",
+      "source": {
+        "x": 0,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 18,
+        "y": 312,
+        "w": 252,
+        "h": 239
+      },
+      "anchor": {
+        "x": 144,
+        "y": 550
+      }
+    },
+    {
+      "name": "unfinished_sketch",
+      "source": {
+        "x": 288,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 309,
+        "y": 321,
+        "w": 246,
+        "h": 222
+      },
+      "anchor": {
+        "x": 432,
+        "y": 542
+      }
+    },
+    {
+      "name": "blank_canvas",
+      "source": {
+        "x": 576,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 598,
+        "y": 321,
+        "w": 244,
+        "h": 222
+      },
+      "anchor": {
+        "x": 720,
+        "y": 542
+      }
+    },
+    {
+      "name": "kota_easel",
+      "source": {
+        "x": 864,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 884,
+        "y": 318,
+        "w": 248,
+        "h": 227
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 544
+      }
+    }
+  ],
+  "animations": []
+}

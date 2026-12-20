@@ -1,0 +1,649 @@
+{
+  "image": "assets/inkbound/sprites/hazards_bazaar_library_sketch.webp",
+  "grid": {
+    "cols": 4,
+    "rows": 4,
+    "frameWidth": 288,
+    "frameHeight": 288
+  },
+  "frames": [
+    {
+      "name": "balon_copet_1",
+      "source": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 71,
+        "y": 21,
+        "w": 146,
+        "h": 248
+      },
+      "anchor": {
+        "x": 144,
+        "y": 268
+      }
+    },
+    {
+      "name": "balon_copet_2",
+      "source": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 330,
+        "y": 52,
+        "w": 203,
+        "h": 217
+      },
+      "anchor": {
+        "x": 432,
+        "y": 268
+      }
+    },
+    {
+      "name": "balon_copet_3",
+      "source": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 603,
+        "y": 53,
+        "w": 234,
+        "h": 216
+      },
+      "anchor": {
+        "x": 720,
+        "y": 268
+      }
+    },
+    {
+      "name": "balon_copet_4",
+      "source": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 915,
+        "y": 68,
+        "w": 186,
+        "h": 201
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 268
+      }
+    },
+    {
+      "name": "kutu_buku_1",
+      "source": {
+        "x": 0,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 40,
+        "y": 409,
+        "w": 207,
+        "h": 148
+      },
+      "anchor": {
+        "x": 144,
+        "y": 556
+      }
+    },
+    {
+      "name": "kutu_buku_2",
+      "source": {
+        "x": 288,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 320,
+        "y": 405,
+        "w": 224,
+        "h": 152
+      },
+      "anchor": {
+        "x": 432,
+        "y": 556
+      }
+    },
+    {
+      "name": "kutu_buku_3",
+      "source": {
+        "x": 576,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 619,
+        "y": 400,
+        "w": 201,
+        "h": 157
+      },
+      "anchor": {
+        "x": 720,
+        "y": 556
+      }
+    },
+    {
+      "name": "kutu_buku_4",
+      "source": {
+        "x": 864,
+        "y": 288,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 902,
+        "y": 415,
+        "w": 211,
+        "h": 142
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 556
+      }
+    },
+    {
+      "name": "garis_patah_1",
+      "source": {
+        "x": 0,
+        "y": 576,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 74,
+        "y": 694,
+        "w": 139,
+        "h": 151
+      },
+      "anchor": {
+        "x": 144,
+        "y": 844
+      }
+    },
+    {
+      "name": "garis_patah_2",
+      "source": {
+        "x": 288,
+        "y": 576,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 341,
+        "y": 660,
+        "w": 181,
+        "h": 185
+      },
+      "anchor": {
+        "x": 432,
+        "y": 844
+      }
+    },
+    {
+      "name": "garis_patah_3",
+      "source": {
+        "x": 576,
+        "y": 576,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 602,
+        "y": 636,
+        "w": 236,
+        "h": 209
+      },
+      "anchor": {
+        "x": 720,
+        "y": 844
+      }
+    },
+    {
+      "name": "garis_patah_4",
+      "source": {
+        "x": 864,
+        "y": 576,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 937,
+        "y": 692,
+        "w": 142,
+        "h": 153
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 844
+      }
+    },
+    {
+      "name": "bayangan_tanda_tangan_1",
+      "source": {
+        "x": 0,
+        "y": 864,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 48,
+        "y": 1042,
+        "w": 191,
+        "h": 91
+      },
+      "anchor": {
+        "x": 144,
+        "y": 1132
+      }
+    },
+    {
+      "name": "bayangan_tanda_tangan_2",
+      "source": {
+        "x": 288,
+        "y": 864,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 347,
+        "y": 970,
+        "w": 170,
+        "h": 163
+      },
+      "anchor": {
+        "x": 432,
+        "y": 1132
+      }
+    },
+    {
+      "name": "bayangan_tanda_tangan_3",
+      "source": {
+        "x": 576,
+        "y": 864,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 599,
+        "y": 934,
+        "w": 241,
+        "h": 199
+      },
+      "anchor": {
+        "x": 720,
+        "y": 1132
+      }
+    },
+    {
+      "name": "bayangan_tanda_tangan_4",
+      "source": {
+        "x": 864,
+        "y": 864,
+        "w": 288,
+        "h": 288
+      },
+      "content": {
+        "x": 882,
+        "y": 944,
+        "w": 252,
+        "h": 189
+      },
+      "anchor": {
+        "x": 1008,
+        "y": 1132
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "balon_copet",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "balon_copet_1",
+          "source": {
+            "x": 0,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 71,
+            "y": 21,
+            "w": 146,
+            "h": 248
+          },
+          "anchor": {
+            "x": 144,
+            "y": 268
+          }
+        },
+        {
+          "name": "balon_copet_2",
+          "source": {
+            "x": 288,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 330,
+            "y": 52,
+            "w": 203,
+            "h": 217
+          },
+          "anchor": {
+            "x": 432,
+            "y": 268
+          }
+        },
+        {
+          "name": "balon_copet_3",
+          "source": {
+            "x": 576,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 603,
+            "y": 53,
+            "w": 234,
+            "h": 216
+          },
+          "anchor": {
+            "x": 720,
+            "y": 268
+          }
+        },
+        {
+          "name": "balon_copet_4",
+          "source": {
+            "x": 864,
+            "y": 0,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 915,
+            "y": 68,
+            "w": 186,
+            "h": 201
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 268
+          }
+        }
+      ]
+    },
+    {
+      "name": "kutu_buku",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "kutu_buku_1",
+          "source": {
+            "x": 0,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 40,
+            "y": 409,
+            "w": 207,
+            "h": 148
+          },
+          "anchor": {
+            "x": 144,
+            "y": 556
+          }
+        },
+        {
+          "name": "kutu_buku_2",
+          "source": {
+            "x": 288,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 320,
+            "y": 405,
+            "w": 224,
+            "h": 152
+          },
+          "anchor": {
+            "x": 432,
+            "y": 556
+          }
+        },
+        {
+          "name": "kutu_buku_3",
+          "source": {
+            "x": 576,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 619,
+            "y": 400,
+            "w": 201,
+            "h": 157
+          },
+          "anchor": {
+            "x": 720,
+            "y": 556
+          }
+        },
+        {
+          "name": "kutu_buku_4",
+          "source": {
+            "x": 864,
+            "y": 288,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 902,
+            "y": 415,
+            "w": 211,
+            "h": 142
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 556
+          }
+        }
+      ]
+    },
+    {
+      "name": "garis_patah",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "garis_patah_1",
+          "source": {
+            "x": 0,
+            "y": 576,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 74,
+            "y": 694,
+            "w": 139,
+            "h": 151
+          },
+          "anchor": {
+            "x": 144,
+            "y": 844
+          }
+        },
+        {
+          "name": "garis_patah_2",
+          "source": {
+            "x": 288,
+            "y": 576,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 341,
+            "y": 660,
+            "w": 181,
+            "h": 185
+          },
+          "anchor": {
+            "x": 432,
+            "y": 844
+          }
+        },
+        {
+          "name": "garis_patah_3",
+          "source": {
+            "x": 576,
+            "y": 576,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 602,
+            "y": 636,
+            "w": 236,
+            "h": 209
+          },
+          "anchor": {
+            "x": 720,
+            "y": 844
+          }
+        },
+        {
+          "name": "garis_patah_4",
+          "source": {
+            "x": 864,
+            "y": 576,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 937,
+            "y": 692,
+            "w": 142,
+            "h": 153
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 844
+          }
+        }
+      ]
+    },
+    {
+      "name": "bayangan_tanda_tangan",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "bayangan_tanda_tangan_1",
+          "source": {
+            "x": 0,
+            "y": 864,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 48,
+            "y": 1042,
+            "w": 191,
+            "h": 91
+          },
+          "anchor": {
+            "x": 144,
+            "y": 1132
+          }
+        },
+        {
+          "name": "bayangan_tanda_tangan_2",
+          "source": {
+            "x": 288,
+            "y": 864,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 347,
+            "y": 970,
+            "w": 170,
+            "h": 163
+          },
+          "anchor": {
+            "x": 432,
+            "y": 1132
+          }
+        },
+        {
+          "name": "bayangan_tanda_tangan_3",
+          "source": {
+            "x": 576,
+            "y": 864,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 599,
+            "y": 934,
+            "w": 241,
+            "h": 199
+          },
+          "anchor": {
+            "x": 720,
+            "y": 1132
+          }
+        },
+        {
+          "name": "bayangan_tanda_tangan_4",
+          "source": {
+            "x": 864,
+            "y": 864,
+            "w": 288,
+            "h": 288
+          },
+          "content": {
+            "x": 882,
+            "y": 944,
+            "w": 252,
+            "h": 189
+          },
+          "anchor": {
+            "x": 1008,
+            "y": 1132
+          }
+        }
+      ]
+    }
+  ]
+}

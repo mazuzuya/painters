@@ -1,0 +1,70 @@
+{
+  "threadCost": {
+    "type": "number", "value": 20, "min": 5, "max": 50, "step": 5,
+    "name": "Ink Thread cost", "description": "Percent of NERO's ink one Ink Thread uses.", "group": "def:nero", "index": 1
+  },
+  "pulseCost": {
+    "type": "number", "value": 30, "min": 5, "max": 60, "step": 5,
+    "name": "Ink Pulse cost", "description": "Percent of NERO's ink one Ink Pulse uses.", "group": "def:nero", "index": 2
+  },
+  "lockCost": {
+    "type": "number", "value": 15, "min": 5, "max": 50, "step": 5,
+    "name": "Ink Lock cost", "description": "Percent of NERO's ink one Ink Lock uses.", "group": "def:nero", "index": 3
+  },
+  "lockSeconds": {
+    "type": "number", "value": 8, "min": 3, "max": 20, "step": 1,
+    "name": "Lock duration", "description": "Seconds locked ink stays solid and walkable before it turns wet again.", "group": "def:nero", "index": 4
+  },
+  "lockRadius": {
+    "type": "number", "value": 4, "min": 1, "max": 7, "step": 1,
+    "name": "Lock reach", "description": "How many tiles around NERO Ink Lock hardens wet ink.", "group": "def:nero", "index": 5
+  },
+  "threadRange": {
+    "type": "number", "value": 4, "min": 2, "max": 7, "step": 1,
+    "name": "Thread range", "description": "How far, in tiles, an Ink Thread can reach.", "group": "def:nero", "index": 6
+  },
+  "refillRate": {
+    "type": "number", "value": 45, "min": 10, "max": 150, "step": 5,
+    "name": "Refill speed", "description": "Ink percent per second NERO regains beside a full ink well.", "group": "def:nero", "index": 7
+  },
+  "echoSeconds": {
+    "type": "number", "value": 6, "min": 2, "max": 15, "step": 0.5,
+    "name": "Echo window", "description": "Seconds the Memory layer stays open after Echo Reveal.", "group": "def:momo", "index": 1
+  },
+  "echoRadius": {
+    "type": "number", "value": 3, "min": 1, "max": 6, "step": 1,
+    "name": "Echo radius", "description": "How many tiles around MOMO Echo Reveal opens.", "group": "def:momo", "index": 2
+  },
+  "rewindSeconds": {
+    "type": "number", "value": 3, "min": 1, "max": 10, "step": 0.5,
+    "name": "Rewind duration", "description": "Seconds erased ink comes back as an echo after Rewind.", "group": "def:momo", "index": 3
+  },
+  "stepTime": {
+    "type": "number", "value": 0.22, "min": 0.1, "max": 0.5, "step": 0.02,
+    "name": "Step time", "description": "Seconds a character takes to walk one tile. Lower is faster.", "group": "def:controls", "index": 1
+  },
+  "worldDesaturation": {
+    "type": "number", "value": 0.5, "min": 0, "max": 1, "step": 0.05,
+    "name": "Lost colour", "description": "How grey the world looks before its pigment is restored.", "group": "def:world", "index": 1
+  },
+  "blankInterval": {
+    "type": "number", "value": 6, "min": 3, "max": 15, "step": 0.5,
+    "name": "Erase interval", "description": "Seconds between The Blank's erasing sweeps in the boss stage.", "group": "def:blank", "index": 1
+  },
+  "showMemoryLayer": {
+    "type": "boolean", "value": false,
+    "name": "Show Memory layer", "description": "Shows every Memory-layer tile as a pencil sketch, for checking level layouts.", "group": "quick", "index": 1
+  },
+  "musicVolume": {
+    "type": "number", "value": 0.35, "min": 0, "max": 1, "step": 0.05,
+    "name": "Music volume", "description": "Loudness of the music-box theme.", "group": "sound", "index": 1
+  },
+  "sfxVolume": {
+    "type": "number", "value": 0.9, "min": 0, "max": 1, "step": 0.05,
+    "name": "Effects volume", "description": "Loudness of ink, dust and machine sounds.", "group": "sound", "index": 2
+  },
+  "muted": {
+    "type": "boolean", "value": false,
+    "name": "Mute", "description": "Silences all sound.", "group": "sound", "index": 3
+  }
+}
