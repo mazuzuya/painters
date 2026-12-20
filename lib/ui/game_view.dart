@@ -14,7 +14,7 @@ import 'screens.dart';
 import 'widgets.dart';
 
 class GameView extends StatefulWidget {
-  /// Sound is synthesized at start-up; tests turn it off.
+  /// Sound is loaded from assets/audio at start-up; tests turn it off.
   final bool audio;
   const GameView({super.key, this.audio = true});
 
@@ -46,7 +46,7 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
   Future<void> _start() async {
     final game = await Game.create();
     if (!mounted) return;
-    if (widget.audio) game.attachAudio(SynthAudio(game.tweaks));
+    if (widget.audio) game.attachAudio(AssetAudio(game.tweaks));
     setState(() => _game = game);
     await game.loadArt();
     if (!mounted) return;

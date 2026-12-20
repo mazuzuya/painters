@@ -66,6 +66,8 @@ flutter:
     - assets/inkbound/areas/
     - assets/inkbound/boss_phases/
     - assets/inkbound/sprites/
+    - assets/audio/sfx/
+    - assets/audio/bgm/
 
   fonts:
     - family: Fredoka

@@ -97,6 +97,9 @@ class Game {
   void attachAudio(GameAudio a) {
     audio = a;
     a.setPrefs(music: state.progress.music, sfx: state.progress.sfx);
+    // Music starts on its own once the player is ready. Browsers may block this
+    // until the first tap, which still triggers it through unlock().
+    a.startMusic();
   }
 
   Future<void> loadArt() async {
